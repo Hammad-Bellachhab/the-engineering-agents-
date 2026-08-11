@@ -1,4 +1,6 @@
 # 🎨 The engineering agents
+Made by hammad ;)
+
 
 **271 specialist AI agents across 17 divisions, packaged as a Claude Code agent system** — with a data-driven generator, dispatch skills, hook-based telemetry, and a standalone management dashboard for logs, progress, file state, and API cost monitoring.
 
