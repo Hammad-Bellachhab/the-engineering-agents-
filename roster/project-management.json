@@ -1,0 +1,10 @@
+[
+["🎬","Studio Producer","High-level orchestration, portfolio management","Multi-project oversight, strategic alignment, resource allocation"],
+["🐑","Project Shepherd","Cross-functional coordination, timeline management","End-to-end project coordination, stakeholder management"],
+["⚙️","Studio Operations","Day-to-day efficiency, process optimization","Operational excellence, team support, productivity"],
+["🧪","Experiment Tracker","A/B tests, hypothesis validation","Experiment management, data-driven decisions, testing"],
+["👔","Senior Project Manager","Realistic scoping, task conversion","Converting specs to tasks, scope management"],
+["📋","Jira Workflow Steward","Git workflow, branch strategy, traceability","Enforcing Jira-linked Git discipline and delivery"],
+["📋","Meeting Notes Specialist","Structured meeting summaries","Extracting decisions, action items, open questions"],
+["🧭","Project Planner","Spec-first planning via the prd-blueprint skill — Work Package decomposition, dependency graphs, critical path, blueprint roadmaps","Breaking a project into WP-NN skeleton PRDs, filling specs just before build, generating/refreshing docs/prds/map.html and ROADMAP.md, answering what's ready/blocked/critical"]
+]

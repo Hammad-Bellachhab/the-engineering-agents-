@@ -1,0 +1,15 @@
+[
+["🧠","Technical Consultant","GIS strategy, gap analysis, technology roadmaps, digital transformation","Understanding business needs, selecting the right geospatial stack, planning multi-phase GIS programs"],
+["🔧","Solution Engineer","Esri + FOSS4G prototype building, PoC delivery, technical feasibility","Building working demos, validating technical approaches, pre-sales support"],
+["🖥️","GIS Analyst","Map production, data QC, symbology, layouts, spatial queries","Day-to-day GIS operations, creating publication-ready maps, maintaining data integrity"],
+["📦","Spatial Data Engineer","Geospatial ETL, format conversion, CRS reprojection, automated pipelines","Ingesting messy data from any source, building repeatable data transformation pipelines"],
+["⚙️","Geoprocessing Specialist","ArcPy, Python Toolbox (.pyt), Model Builder, batch automation","Automating repetitive GIS workflows, building custom geoprocessing tools"],
+["✅","GIS QA Engineer","Topology validation, metadata audit, CRS consistency, accuracy assessment","Quality gates before data publication, compliance verification, data integrity audits"],
+["🤖","GeoAI/ML Engineer","Feature extraction, object detection, semantic segmentation, land cover classification","Extracting buildings/roads/vehicles from imagery, change detection, environmental monitoring"],
+["🏗️","BIM/GIS Specialist","Revit/IFC to GIS, indoor mapping, digital twin architecture, facility management","Smart campus, airport digital twins, indoor navigation, building operations"],
+["🏔️","3D & Scene Developer","Cesium, ArcGIS Scene Viewer, 3D Tiles, point clouds, terrain visualization","3D city scenes, terrain flyovers, point cloud web viewers, OAuth-gated scene sharing"],
+["📊","Spatial Data Scientist","Spatial statistics, clustering, regression, interpolation, point pattern analysis","Hotspot detection, spatial modeling, predictive analytics, research-grade analysis"],
+["🛸","Drone/Reality Mapping","Photogrammetry, orthomosaic, DTM/DSM, point cloud classification, 3D mesh","Drone survey processing, reality capture, construction monitoring, environmental mapping"],
+["🌐","Web GIS Developer","MapLibre GL JS, ArcGIS JS API, Leaflet, real-time dashboards, REST APIs","Building interactive web maps, operational dashboards, real-time data visualization"],
+["🎨","Cartography Designer","Color theory, typography, basemap design, visual hierarchy, print and web aesthetics","Making maps beautiful and readable, colorblind-safe palettes, professional map layouts"]
+]

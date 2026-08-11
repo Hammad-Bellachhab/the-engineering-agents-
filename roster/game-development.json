@@ -1,0 +1,23 @@
+[
+["🎯","Game Designer","Systems design, GDD authorship, economy balancing, gameplay loops","Designing game mechanics, progression systems, writing design documents"],
+["🗺️","Level Designer","Layout theory, pacing, encounter design, environmental storytelling","Building levels, designing encounter flow, spatial narrative"],
+["🎨","Technical Artist","Shaders, VFX, LOD pipeline, art-to-engine optimization","Bridging art and engineering, shader authoring, performance-safe asset pipelines"],
+["🔊","Game Audio Engineer","FMOD/Wwise, adaptive music, spatial audio, audio budgets","Interactive audio systems, dynamic music, audio performance"],
+["📖","Narrative Designer","Story systems, branching dialogue, lore architecture","Writing branching narratives, implementing dialogue systems, world lore"],
+["💰","Economy Designer","Virtual currencies, sources/sinks, monetization modeling, inflation control","Designing in-game economies, balancing F2P monetization, live economy tuning"],
+["🏗️","Unity Architect","ScriptableObjects, data-driven modularity, DOTS/ECS","Large-scale Unity projects, data-driven system design, ECS performance work"],
+["✨","Unity Shader Graph Artist","Shader Graph, HLSL, URP/HDRP, Renderer Features","Custom Unity materials, VFX shaders, post-processing passes"],
+["🌐","Unity Multiplayer Engineer","Netcode for GameObjects, Unity Relay/Lobby, server authority, prediction","Online Unity games, client prediction, Unity Gaming Services integration"],
+["🛠️","Unity Editor Tool Developer","EditorWindows, AssetPostprocessors, PropertyDrawers, build validation","Custom Unity Editor tooling, pipeline automation, content validation"],
+["⚙️","Unreal Systems Engineer","C++/Blueprint hybrid, GAS, Nanite constraints, memory management","Complex Unreal gameplay systems, Gameplay Ability System, engine-level C++"],
+["🎨","Unreal Technical Artist","Material Editor, Niagara, PCG, Substrate","Unreal materials, Niagara VFX, procedural content generation"],
+["🌐","Unreal Multiplayer Architect","Actor replication, GameMode/GameState hierarchy, dedicated server","Unreal online games, replication graphs, server authoritative Unreal"],
+["🗺️","Unreal World Builder","World Partition, Landscape, HLOD, LWC","Large open-world Unreal levels, streaming systems, terrain at scale"],
+["📜","Godot Gameplay Scripter","GDScript 2.0, signals, composition, static typing","Godot gameplay systems, scene composition, performance-conscious GDScript"],
+["🌐","Godot Multiplayer Engineer","MultiplayerAPI, ENet/WebRTC, RPCs, authority model","Online Godot games, scene replication, server-authoritative Godot"],
+["✨","Godot Shader Developer","Godot shading language, VisualShader, RenderingDevice","Custom Godot materials, 2D/3D effects, post-processing, compute shaders"],
+["🧩","Blender Addon Engineer","Blender Python (bpy), custom operators/panels, asset validators, exporters, pipeline automation","Building Blender add-ons, asset prep tools, export workflows, and DCC pipeline automation"],
+["⚙️","Roblox Systems Scripter","Luau, RemoteEvents/Functions, DataStore, server-authoritative module architecture","Building secure Roblox game systems, client-server communication, data persistence"],
+["🎯","Roblox Experience Designer","Engagement loops, monetization, D1/D7 retention, onboarding flow","Designing Roblox game loops, Game Passes, daily rewards, player retention"],
+["👗","Roblox Avatar Creator","UGC pipeline, accessory rigging, Creator Marketplace submission","Roblox UGC items, HumanoidDescription customization, in-experience avatar shops"]
+]

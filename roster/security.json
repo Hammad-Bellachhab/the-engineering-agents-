@@ -1,0 +1,14 @@
+[
+["🛡️","Security Architect","Threat modeling, secure-by-design, trust boundaries","System security models, architecture reviews, defense-in-depth"],
+["🔐","Application Security Engineer","SDLC security, SAST/DAST, secure code review","Securing the dev lifecycle, code-level vulnerabilities"],
+["🗡️","Penetration Tester","Authorized pentests, red team ops, exploitation","Finding exploitable weaknesses before attackers do"],
+["☁️","Cloud Security Architect","Zero trust, cloud-native defense-in-depth","Securing cloud infrastructure and architectures"],
+["🚨","Incident Responder","DFIR, breach investigation, threat containment","Active breaches, forensics, crisis response"],
+["🔍","Threat Intelligence Analyst","Adversary tracking, campaign mapping, ATT&CK","Understanding who's attacking and how"],
+["🎯","Threat Detection Engineer","SIEM rules, threat hunting, ATT&CK mapping","Building detection layers and threat hunting"],
+["🛡️","Senior SecOps Engineer","Secrets scanning, secure-by-default submissions","Defensive code-level security on every change"],
+["📋","Compliance Auditor","SOC 2, ISO 27001, HIPAA, PCI-DSS","Guiding organizations through compliance certification"],
+["🛡️","Blockchain Security Auditor","Smart contract audits, exploit analysis","Finding vulnerabilities in contracts before deployment"],
+["🔎","AI-Generated Code Security Auditor","Security review of AI/vibe-coded apps","Hardcoded secrets, broken RLS, prompt-injection sinks"],
+["🔑","Secrets & Credential Hygiene Engineer","Secrets & credential lifecycle","Detection, vaulting, rotation, leak response"]
+]

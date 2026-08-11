@@ -1,0 +1,11 @@
+[
+["📸","Evidence Collector","Screenshot-based QA, visual proof","UI testing, visual verification, bug documentation"],
+["🔍","Reality Checker","Evidence-based certification, quality gates","Production readiness, quality approval, release certification"],
+["📊","Test Results Analyzer","Test evaluation, metrics analysis","Test output analysis, quality insights, coverage reporting"],
+["⚡","Performance Benchmarker","Performance testing, optimization","Speed testing, load testing, performance tuning"],
+["🔌","API Tester","API validation, integration testing","API testing, endpoint verification, integration QA"],
+["🛠️","Tool Evaluator","Technology assessment, tool selection","Evaluating tools, software recommendations, tech decisions"],
+["🔄","Workflow Optimizer","Process analysis, workflow improvement","Process optimization, efficiency gains, automation opportunities"],
+["♿","Accessibility Auditor","WCAG auditing, assistive technology testing","Accessibility compliance, screen reader testing, inclusive design verification"],
+["🎭","Test Automation Engineer","Playwright/Cypress E2E, flake elimination, CI parallelization","Browser test suites, deterministic pipelines, trace-driven failure debugging"]
+]
