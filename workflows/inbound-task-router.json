@@ -1,0 +1,77 @@
+{
+  "name": "Inbound Task Router",
+  "id": "inbound-task-router",
+  "nodes": [
+    {
+      "name": "Task Webhook",
+      "type": "trigger.webhook",
+      "parameters": {
+        "path": "/hooks/tasks",
+        "dedupe_key": "{{ $json.event_id }}"
+      },
+      "notes": "Simulate a delivery: python3 -m engine run workflows/inbound-task-router.json --payload '{\"event_id\": \"evt-1\", \"kind\": \"bug\", \"summary\": \"login broken\"}' --idempotency-key evt-1"
+    },
+    {
+      "name": "Classify",
+      "type": "flow.switch",
+      "parameters": {
+        "expression": "{{ $json.kind }}",
+        "cases": {
+          "bug": "bugs",
+          "security": "security",
+          "content": "content"
+        }
+      }
+    },
+    {
+      "name": "Dispatch Engineer",
+      "type": "agency.dispatch",
+      "parameters": {"agent": "senior-developer", "task": "Inbound bug report: {{ $json.summary }}. Reproduce, diagnose, and propose a minimal fix."}
+    },
+    {
+      "name": "Dispatch Security",
+      "type": "agency.dispatch",
+      "parameters": {"agent": "incident-responder", "task": "Inbound security report: {{ $json.summary }}. Triage severity and contain if real."}
+    },
+    {
+      "name": "Dispatch Content",
+      "type": "agency.dispatch",
+      "parameters": {"agent": "content-creator", "task": "Inbound content request: {{ $json.summary }}."}
+    },
+    {
+      "name": "Dispatch Generalist",
+      "type": "agency.dispatch",
+      "parameters": {"agent": "chief-of-staff", "task": "Unclassified inbound task: {{ $json.summary }}. Route it to the right division."}
+    },
+    {
+      "name": "Collect Briefs",
+      "type": "flow.merge"
+    },
+    {
+      "name": "Receipt",
+      "type": "transform.set",
+      "parameters": {
+        "keep_only": true,
+        "values": {
+          "dispatched_to": "{{ $json.agent }}",
+          "brief": "{{ $json.brief_path }}",
+          "run": "{{ $run.id }}"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Task Webhook": {"main": [{"node": "Classify"}]},
+    "Classify": {
+      "bugs": [{"node": "Dispatch Engineer"}],
+      "security": [{"node": "Dispatch Security"}],
+      "content": [{"node": "Dispatch Content"}],
+      "default": [{"node": "Dispatch Generalist"}]
+    },
+    "Dispatch Engineer": {"main": [{"node": "Collect Briefs"}]},
+    "Dispatch Security": {"main": [{"node": "Collect Briefs"}]},
+    "Dispatch Content": {"main": [{"node": "Collect Briefs"}]},
+    "Dispatch Generalist": {"main": [{"node": "Collect Briefs"}]},
+    "Collect Briefs": {"main": [{"node": "Receipt"}]}
+  }
+}

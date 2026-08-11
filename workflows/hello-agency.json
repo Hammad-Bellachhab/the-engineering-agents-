@@ -1,0 +1,60 @@
+{
+  "name": "Hello Agency",
+  "id": "hello-agency",
+  "nodes": [
+    {
+      "name": "Start",
+      "type": "trigger.manual",
+      "parameters": {"payload": {"visitor": "friend", "vip": false}},
+      "notes": "Run with --payload '{\"visitor\": \"Ada\", \"vip\": true}' to exercise the other branch."
+    },
+    {
+      "name": "Compose Greeting",
+      "type": "transform.set",
+      "parameters": {
+        "values": {
+          "greeting": "{{ 'Hello, ' + $json.visitor + '!' }}",
+          "greeted_at": "{{ $now }}"
+        }
+      }
+    },
+    {
+      "name": "VIP?",
+      "type": "flow.if",
+      "parameters": {"condition": "{{ $json.vip == True }}"}
+    },
+    {
+      "name": "Roll Out Red Carpet",
+      "type": "transform.set",
+      "parameters": {"values": {"treatment": "red carpet", "assigned_host": "chief-of-staff"}}
+    },
+    {
+      "name": "Standard Welcome",
+      "type": "transform.set",
+      "parameters": {"values": {"treatment": "standard tour"}}
+    },
+    {
+      "name": "Reunite",
+      "type": "flow.merge"
+    },
+    {
+      "name": "Write Visit Log",
+      "type": "file.write",
+      "parameters": {
+        "path": "logs/visits/{{ $run.id }}.json",
+        "content": "{{ $json }}"
+      }
+    }
+  ],
+  "connections": {
+    "Start": {"main": [{"node": "Compose Greeting"}]},
+    "Compose Greeting": {"main": [{"node": "VIP?"}]},
+    "VIP?": {
+      "true": [{"node": "Roll Out Red Carpet"}],
+      "false": [{"node": "Standard Welcome"}]
+    },
+    "Roll Out Red Carpet": {"main": [{"node": "Reunite"}]},
+    "Standard Welcome": {"main": [{"node": "Reunite"}]},
+    "Reunite": {"main": [{"node": "Write Visit Log"}]}
+  }
+}

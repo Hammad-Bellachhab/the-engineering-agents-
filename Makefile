@@ -1,14 +1,20 @@
 # The Agency — convenience targets (zero external dependencies; Python 3.9+)
 
-.PHONY: generate validate dashboard clean-logs clean roadmap roadmap-status
+.PHONY: generate validate test workflows dashboard clean-logs clean roadmap roadmap-status
 
 PRDS_DIR ?= docs/prds
 
-generate: ## regenerate all agent definitions, catalog, and manifest from roster/*.json
+generate: ## regenerate all agent definitions, catalog, manifest, and plugin manifest from roster/*.json
 	python3 scripts/generate_agents.py
 
-validate: ## validate roster data + generated agents
+validate: ## validate roster data + generated agents + plugin manifest
 	python3 scripts/validate_roster.py
+
+test: ## run the workflow engine test suite
+	python3 -m unittest discover -s tests -t .
+
+workflows: ## validate every workflow document in workflows/
+	python3 -m engine validate workflows/*.json
 
 dashboard: ## run the management dashboard on http://127.0.0.1:4321
 	python3 dashboard/server.py

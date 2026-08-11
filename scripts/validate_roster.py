@@ -7,6 +7,8 @@ Checks:
   3. Every roster entry has a generated .md file under .claude/agents/ (per manifest).
   4. Every generated file has parseable frontmatter with matching name + description.
   5. manifest.json and docs/AGENTS.md are in sync with the roster (agent counts).
+  6. Every roster/overlays/<slug>.md maps to a rostered agent, and its content is
+     present in that agent's generated definition (Domain knowledge section).
 
 Exit code 0 = all good, 1 = failures (each printed with file context).
 """
@@ -17,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from generate_agents import DIVISIONS, slugify  # noqa: E402
+from generate_agents import DIVISIONS, OVERLAYS_DIR, slugify  # noqa: E402
 
 errors = []
 
@@ -79,6 +81,41 @@ def main():
                 err(f"{a['file']}: description is not a valid quoted string")
             checked += 1
         print(f"  {checked} agent files verified")
+
+    print("== plugin manifest ==")
+    plugin_path = ROOT / ".claude-plugin" / "plugin.json"
+    if not plugin_path.exists():
+        err(".claude-plugin/plugin.json missing")
+    else:
+        plugin = json.loads(plugin_path.read_text(encoding="utf-8"))
+        listed = plugin.get("agents", [])
+        if len(listed) != total:
+            err(f"plugin.json lists {len(listed)} agents but roster has {total} — regenerate")
+        else:
+            missing = [f for f in listed if not (ROOT / f).exists()]
+            for f in missing[:5]:
+                err(f"plugin.json references missing agent file {f}")
+            if not missing:
+                print(f"  plugin manifest in sync ({len(listed)} agents)")
+
+    print("== overlays ==")
+    overlays = sorted(OVERLAYS_DIR.glob("*.md")) if OVERLAYS_DIR.exists() else []
+    files_by_slug = {}
+    if manifest_path.exists():
+        files_by_slug = {a["slug"]: a["file"] for a in manifest.get("agents", [])}
+    for path in overlays:
+        slug = path.stem
+        if slug not in slugs:
+            err(f"{path.relative_to(ROOT)}: overlay has no matching roster entry")
+            continue
+        agent_file = files_by_slug.get(slug)
+        if not agent_file:
+            err(f"{path.relative_to(ROOT)}: agent '{slug}' missing from manifest — regenerate")
+            continue
+        agent_text = (ROOT / agent_file).read_text(encoding="utf-8") if (ROOT / agent_file).exists() else ""
+        if "## Domain knowledge" not in agent_text or path.read_text(encoding="utf-8").strip() not in agent_text:
+            err(f"{agent_file}: overlay content out of sync — regenerate")
+    print(f"  {len(overlays)} overlay(s) verified")
 
     print("== docs ==")
     catalog = ROOT / "docs" / "AGENTS.md"

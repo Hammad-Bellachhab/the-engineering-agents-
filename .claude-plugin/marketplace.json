@@ -1,0 +1,19 @@
+{
+  "name": "the-agency-marketplace",
+  "owner": {
+    "name": "Hammad Bellachhab"
+  },
+  "metadata": {
+    "description": "Marketplace for The Agency — a 272-agent Claude Code roster with skills and a built-in workflow engine.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "the-agency",
+      "source": "./",
+      "description": "272 specialist agents (including the n8n Automation Architect), /roster and /add-agent dispatch skills, /workflow and /n8n automation skills, and the stdlib workflow engine.",
+      "category": "productivity",
+      "keywords": ["agents", "automation", "n8n", "workflows"]
+    }
+  ]
+}

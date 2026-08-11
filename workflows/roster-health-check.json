@@ -1,0 +1,57 @@
+{
+  "name": "Roster Health Check",
+  "id": "roster-health-check",
+  "nodes": [
+    {
+      "name": "Nightly",
+      "type": "trigger.schedule",
+      "parameters": {"cron": "0 3 * * *"},
+      "notes": "Cron is documentation; wire a real scheduler (cron/launchd/CI) to `python3 -m engine run workflows/roster-health-check.json`."
+    },
+    {
+      "name": "Regenerate Agents",
+      "type": "execute.command",
+      "parameters": {"command": "python3 scripts/generate_agents.py"},
+      "retry": {"max_attempts": 2, "wait_seconds": 2, "retry_all": true}
+    },
+    {
+      "name": "Validate Roster",
+      "type": "execute.command",
+      "parameters": {"command": "python3 scripts/validate_roster.py"},
+      "on_error": "error-output"
+    },
+    {
+      "name": "Summarize",
+      "type": "transform.code",
+      "parameters": {
+        "code": "summary = items[0]['stdout'].splitlines()[-1] if items else 'no output'\nresult = [{'status': 'healthy', 'summary': summary}]"
+      }
+    },
+    {
+      "name": "Write Report",
+      "type": "file.write",
+      "parameters": {
+        "path": "logs/reports/roster-health-{{ $today }}.md",
+        "content": "# Roster health — {{ $now }}\n\n- status: {{ $json.status }}\n- validator: {{ $json.summary }}\n- run: {{ $run.id }}\n"
+      }
+    },
+    {
+      "name": "Escalate Failure",
+      "type": "agency.dispatch",
+      "parameters": {
+        "agent": "incident-response-commander",
+        "mode": "brief",
+        "task": "The nightly roster health check failed. Validator error: {{ $json.error }}. Investigate the roster data and generated agents, restore validation to green, and note the root cause."
+      }
+    }
+  ],
+  "connections": {
+    "Nightly": {"main": [{"node": "Regenerate Agents"}]},
+    "Regenerate Agents": {"main": [{"node": "Validate Roster"}]},
+    "Validate Roster": {
+      "main": [{"node": "Summarize"}],
+      "error": [{"node": "Escalate Failure"}]
+    },
+    "Summarize": {"main": [{"node": "Write Report"}]}
+  }
+}

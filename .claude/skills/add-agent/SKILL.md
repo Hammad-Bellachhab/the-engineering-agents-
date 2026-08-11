@@ -16,4 +16,6 @@ The arguments describe the new agent (name, specialty, when to use, and optional
    ```
 5. Confirm to the user: the new agent's slug, its file under `.claude/agents/`, and remind them that new agent definitions are picked up on the next session start.
 
-For retiring an agent: remove its row, regenerate with `--clean`, then validate.
+Deep specialist? If the request includes substantial domain knowledge the generic template can't carry, also write `roster/overlays/<slug>.md` with that knowledge before regenerating — the generator appends it to the agent as a "Domain knowledge" section (see `roster/overlays/n8n-automation-architect.md` for the reference example).
+
+For retiring an agent: remove its row (and its overlay file, if any), regenerate with `--clean`, then validate.

@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """Generate Claude Code agent definitions from the roster data files.
 
-Reads every roster/<division>.json (a list of [emoji, name, specialty, when_to_use]
+Reads every roster/<division>.json (a list of [emoji, name, specialty, when_use]
 tuples), and emits:
 
   .claude/agents/<division>/<slug>.md   one agent definition per roster entry
   docs/AGENTS.md                        the full generated catalog
   roster/manifest.json                  machine-readable index (used by the dashboard)
+  .claude-plugin/plugin.json            agents/skills lists refreshed in the plugin manifest
+
+Deep specialists: if roster/overlays/<slug>.md exists, its content is appended to
+that agent's generated definition as a "## Domain knowledge" section. Overlays are
+source data (edit them freely); the generated .md files remain hands-off.
 
 Usage:
   python3 scripts/generate_agents.py            # generate everything
@@ -23,8 +28,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ROSTER_DIR = ROOT / "roster"
+OVERLAYS_DIR = ROSTER_DIR / "overlays"
 AGENTS_DIR = ROOT / ".claude" / "agents"
 DOCS_DIR = ROOT / "docs"
+PLUGIN_MANIFEST = ROOT / ".claude-plugin" / "plugin.json"
 
 # division key -> (emoji, display name, tagline)
 DIVISIONS = {
@@ -131,6 +138,10 @@ def load_roster():
     return roster
 
 
+def overlay_path(slug: str) -> Path:
+    return OVERLAYS_DIR / f"{slug}.md"
+
+
 def agent_markdown(entry: dict) -> str:
     key = entry["division"]
     div_emoji, div_name, tagline = DIVISIONS[key]
@@ -144,7 +155,27 @@ def agent_markdown(entry: dict) -> str:
         div_name=div_name, tagline=tagline, specialty=entry["specialty"].rstrip("."),
         use=entry["use"].rstrip("."), style=DIVISION_STYLE[key],
     )
+    overlay = overlay_path(entry["slug"])
+    if overlay.exists():
+        body += "\n## Domain knowledge\n\n" + overlay.read_text(encoding="utf-8").strip() + "\n"
     return "\n".join(lines) + body
+
+
+def write_plugin_manifest(manifest, count):
+    """Refresh the agents/skills lists in .claude-plugin/plugin.json (if present).
+
+    The Claude Code plugin schema wants `agents` as a list of .md files and
+    `skills` as a list of directories; keeping them generator-emitted means the
+    plugin can never drift from the roster.
+    """
+    if not PLUGIN_MANIFEST.exists():
+        return
+    doc = json.loads(PLUGIN_MANIFEST.read_text(encoding="utf-8"))
+    doc["agents"] = ["./" + a["file"] for a in manifest["agents"]]
+    doc["skills"] = ["./.claude/skills"]
+    doc["description"] = re.sub(r"\b\d+ specialist agents\b", f"{count} specialist agents",
+                                doc.get("description", ""))
+    PLUGIN_MANIFEST.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def write_catalog(roster, generated_at):
@@ -187,6 +218,12 @@ def main():
                 sys.exit(f"error: duplicate slug '{e['slug']}' in {key} and {seen[e['slug']]}")
             seen[e["slug"]] = key
 
+    # Every overlay must belong to a rostered agent — orphans are a data error.
+    if OVERLAYS_DIR.exists():
+        for path in sorted(OVERLAYS_DIR.glob("*.md")):
+            if path.stem not in seen:
+                sys.exit(f"error: overlay {path} has no matching roster entry (slug '{path.stem}')")
+
     generated_at = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     count = 0
     manifest = {"generated_at": generated_at, "flat": args.flat, "divisions": {}, "agents": []}
@@ -198,14 +235,18 @@ def main():
         for e in entries:
             path = target / f"{e['slug']}.md"
             path.write_text(agent_markdown(e), encoding="utf-8")
-            manifest["agents"].append({**e, "file": str(path.relative_to(ROOT))})
+            manifest["agents"].append({**e, "file": str(path.relative_to(ROOT)),
+                                       "overlay": overlay_path(e["slug"]).exists()})
             count += 1
 
     (ROSTER_DIR / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
     write_catalog(roster, generated_at)
+    write_plugin_manifest(manifest, count)
     print(f"generated {count} agents across {len(roster)} divisions -> {AGENTS_DIR}")
     print(f"catalog  -> {DOCS_DIR / 'AGENTS.md'}")
     print(f"manifest -> {ROSTER_DIR / 'manifest.json'}")
+    if PLUGIN_MANIFEST.exists():
+        print(f"plugin   -> {PLUGIN_MANIFEST}")
 
 
 if __name__ == "__main__":

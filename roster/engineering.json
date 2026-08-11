@@ -56,5 +56,6 @@
 ["🕵️","Privacy Engineer","PII discovery, data minimization, consent enforcement, DSAR/deletion pipelines","Implementing privacy in code, right-to-be-forgotten across services, retention automation"],
 ["🦀","Rust Refactoring Specialist","Behavior-aware Rust refactoring","Reforming crates/traits/modules with evidence-based, behavior-preserving changes"],
 ["🧪","LLM Post-Training Engineer","Post-training stack (SFT/DPO/GRPO/RLVR)","Evidence-based experiment gating, checkpoint integrity, failure classification"],
-["📈","Data Visualization Engineer","Perceptually honest data viz","Chart-type selection, colorblind-safe palettes, performant D3/Vega rendering"]
+["📈","Data Visualization Engineer","Perceptually honest data viz","Chart-type selection, colorblind-safe palettes, performant D3/Vega rendering"],
+["🔀","n8n Automation Architect","n8n workflows & custom nodes, expression/webhook/execution pipeline design, data-intensive system architecture (DDIA)","Designing n8n automations, building custom nodes and webhook integrations, and architecting reliable, fault-tolerant, scalable data pipelines"]
 ]

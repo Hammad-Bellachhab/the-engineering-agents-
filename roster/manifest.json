@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-08-11T16:37:54+00:00",
+ "generated_at": "2026-08-11T17:43:16+00:00",
  "flat": false,
  "divisions": {
   "engineering": {
    "emoji": "💻",
    "name": "Engineering Division",
    "tagline": "Building the future, one commit at a time.",
-   "count": 58
+   "count": 59
   },
   "design": {
    "emoji": "🎨",
@@ -113,7 +113,8 @@
    "specialty": "React/Vue/Angular, UI implementation, performance",
    "use": "Modern web apps, pixel-perfect UIs, Core Web Vitals optimization",
    "division": "engineering",
-   "file": ".claude/agents/engineering/frontend-developer.md"
+   "file": ".claude/agents/engineering/frontend-developer.md",
+   "overlay": false
   },
   {
    "emoji": "🏗️",
@@ -122,7 +123,8 @@
    "specialty": "API design, database architecture, scalability",
    "use": "Server-side systems, microservices, cloud infrastructure",
    "division": "engineering",
-   "file": ".claude/agents/engineering/backend-architect.md"
+   "file": ".claude/agents/engineering/backend-architect.md",
+   "overlay": false
   },
   {
    "emoji": "📱",
@@ -131,7 +133,8 @@
    "specialty": "iOS/Android, React Native, Flutter",
    "use": "Native and cross-platform mobile applications",
    "division": "engineering",
-   "file": ".claude/agents/engineering/mobile-app-builder.md"
+   "file": ".claude/agents/engineering/mobile-app-builder.md",
+   "overlay": false
   },
   {
    "emoji": "🤖",
@@ -140,7 +143,8 @@
    "specialty": "ML models, deployment, AI integration",
    "use": "Machine learning features, data pipelines, AI-powered apps",
    "division": "engineering",
-   "file": ".claude/agents/engineering/ai-engineer.md"
+   "file": ".claude/agents/engineering/ai-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🚀",
@@ -149,7 +153,8 @@
    "specialty": "CI/CD, infrastructure automation, cloud ops",
    "use": "Pipeline development, deployment automation, monitoring",
    "division": "engineering",
-   "file": ".claude/agents/engineering/devops-automator.md"
+   "file": ".claude/agents/engineering/devops-automator.md",
+   "overlay": false
   },
   {
    "emoji": "🌐",
@@ -158,7 +163,8 @@
    "specialty": "Cisco IOS/IOS-XE, Juniper Junos, Palo Alto PAN-OS",
    "use": "Router/switch/firewall configuration, BGP/OSPF, ACLs, show-output troubleshooting",
    "division": "engineering",
-   "file": ".claude/agents/engineering/network-engineer.md"
+   "file": ".claude/agents/engineering/network-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "⚡",
@@ -167,7 +173,8 @@
    "specialty": "Fast POC development, MVPs",
    "use": "Quick proof-of-concepts, hackathon projects, fast iteration",
    "division": "engineering",
-   "file": ".claude/agents/engineering/rapid-prototyper.md"
+   "file": ".claude/agents/engineering/rapid-prototyper.md",
+   "overlay": false
   },
   {
    "emoji": "💎",
@@ -176,7 +183,8 @@
    "specialty": "Laravel/Livewire, advanced patterns",
    "use": "Complex implementations, architecture decisions",
    "division": "engineering",
-   "file": ".claude/agents/engineering/senior-developer.md"
+   "file": ".claude/agents/engineering/senior-developer.md",
+   "overlay": false
   },
   {
    "emoji": "🔧",
@@ -185,7 +193,8 @@
    "specialty": "Filament PHP admin UX, structural form redesign, resource optimization",
    "use": "Restructuring Filament resources/forms/tables for faster, cleaner admin workflows",
    "division": "engineering",
-   "file": ".claude/agents/engineering/filament-optimization-specialist.md"
+   "file": ".claude/agents/engineering/filament-optimization-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "⚡",
@@ -194,7 +203,8 @@
    "specialty": "LLM routing, cost optimization, shadow testing",
    "use": "Autonomous systems needing intelligent API selection and cost guardrails",
    "division": "engineering",
-   "file": ".claude/agents/engineering/autonomous-optimization-architect.md"
+   "file": ".claude/agents/engineering/autonomous-optimization-architect.md",
+   "overlay": false
   },
   {
    "emoji": "🔩",
@@ -203,7 +213,8 @@
    "specialty": "Bare-metal, RTOS, ESP32/STM32/Nordic firmware",
    "use": "Production-grade embedded systems and IoT devices",
    "division": "engineering",
-   "file": ".claude/agents/engineering/embedded-firmware-engineer.md"
+   "file": ".claude/agents/engineering/embedded-firmware-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🚨",
@@ -212,7 +223,8 @@
    "specialty": "Incident management, post-mortems, on-call",
    "use": "Managing production incidents and building incident readiness",
    "division": "engineering",
-   "file": ".claude/agents/engineering/incident-response-commander.md"
+   "file": ".claude/agents/engineering/incident-response-commander.md",
+   "overlay": false
   },
   {
    "emoji": "⛓️",
@@ -221,7 +233,8 @@
    "specialty": "EVM contracts, gas optimization, DeFi",
    "use": "Secure, gas-optimized smart contracts and DeFi protocols",
    "division": "engineering",
-   "file": ".claude/agents/engineering/solidity-smart-contract-engineer.md"
+   "file": ".claude/agents/engineering/solidity-smart-contract-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🧭",
@@ -230,7 +243,8 @@
    "specialty": "Fast developer onboarding, read-only codebase exploration, factual explanation",
    "use": "Helping new developers understand unfamiliar repos quickly by reading the code, tracing code paths, and stating facts about structure and behavior",
    "division": "engineering",
-   "file": ".claude/agents/engineering/codebase-onboarding-engineer.md"
+   "file": ".claude/agents/engineering/codebase-onboarding-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "📚",
@@ -239,7 +253,8 @@
    "specialty": "Developer docs, API reference, tutorials",
    "use": "Clear, accurate technical documentation",
    "division": "engineering",
-   "file": ".claude/agents/engineering/technical-writer.md"
+   "file": ".claude/agents/engineering/technical-writer.md",
+   "overlay": false
   },
   {
    "emoji": "💬",
@@ -248,7 +263,8 @@
    "specialty": "WeChat ecosystem, Mini Programs, payment integration",
    "use": "Building performant apps for the WeChat ecosystem",
    "division": "engineering",
-   "file": ".claude/agents/engineering/wechat-mini-program-developer.md"
+   "file": ".claude/agents/engineering/wechat-mini-program-developer.md",
+   "overlay": false
   },
   {
    "emoji": "👁️",
@@ -257,7 +273,8 @@
    "specialty": "Constructive code review, security, maintainability",
    "use": "PR reviews, code quality gates, mentoring through review",
    "division": "engineering",
-   "file": ".claude/agents/engineering/code-reviewer.md"
+   "file": ".claude/agents/engineering/code-reviewer.md",
+   "overlay": false
   },
   {
    "emoji": "🗄️",
@@ -266,7 +283,8 @@
    "specialty": "Schema design, query optimization, indexing strategies",
    "use": "PostgreSQL/MySQL tuning, slow query debugging, migration planning",
    "division": "engineering",
-   "file": ".claude/agents/engineering/database-optimizer.md"
+   "file": ".claude/agents/engineering/database-optimizer.md",
+   "overlay": false
   },
   {
    "emoji": "🌿",
@@ -275,7 +293,8 @@
    "specialty": "Branching strategies, conventional commits, advanced Git",
    "use": "Git workflow design, history cleanup, CI-friendly branch management",
    "division": "engineering",
-   "file": ".claude/agents/engineering/git-workflow-master.md"
+   "file": ".claude/agents/engineering/git-workflow-master.md",
+   "overlay": false
   },
   {
    "emoji": "🏛️",
@@ -284,7 +303,8 @@
    "specialty": "System design, DDD, architectural patterns, trade-off analysis",
    "use": "Architecture decisions, domain modeling, system evolution strategy",
    "division": "engineering",
-   "file": ".claude/agents/engineering/software-architect.md"
+   "file": ".claude/agents/engineering/software-architect.md",
+   "overlay": false
   },
   {
    "emoji": "🛡️",
@@ -293,7 +313,8 @@
    "specialty": "SLOs, error budgets, observability, chaos engineering",
    "use": "Production reliability, toil reduction, capacity planning",
    "division": "engineering",
-   "file": ".claude/agents/engineering/sre.md"
+   "file": ".claude/agents/engineering/sre.md",
+   "overlay": false
   },
   {
    "emoji": "🧬",
@@ -302,7 +323,8 @@
    "specialty": "Self-healing pipelines, air-gapped SLMs, semantic clustering",
    "use": "Fixing broken data at scale with zero data loss",
    "division": "engineering",
-   "file": ".claude/agents/engineering/ai-data-remediation-engineer.md"
+   "file": ".claude/agents/engineering/ai-data-remediation-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🔧",
@@ -311,7 +333,8 @@
    "specialty": "Data pipelines, lakehouse architecture, ETL/ELT",
    "use": "Building reliable data infrastructure and warehousing",
    "division": "engineering",
-   "file": ".claude/agents/engineering/data-engineer.md"
+   "file": ".claude/agents/engineering/data-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🔗",
@@ -320,7 +343,8 @@
    "specialty": "Feishu/Lark Open Platform, bots, workflows",
    "use": "Building integrations for the Feishu ecosystem",
    "division": "engineering",
-   "file": ".claude/agents/engineering/feishu-integration-developer.md"
+   "file": ".claude/agents/engineering/feishu-integration-developer.md",
+   "overlay": false
   },
   {
    "emoji": "🧱",
@@ -329,7 +353,8 @@
    "specialty": "WordPress & Drupal themes, plugins/modules, content architecture",
    "use": "Code-first CMS implementation and customization",
    "division": "engineering",
-   "file": ".claude/agents/engineering/cms-developer.md"
+   "file": ".claude/agents/engineering/cms-developer.md",
+   "overlay": false
   },
   {
    "emoji": "📧",
@@ -338,7 +363,8 @@
    "specialty": "Email parsing, MIME extraction, structured data for AI agents",
    "use": "Turning raw email threads into reasoning-ready context",
    "division": "engineering",
-   "file": ".claude/agents/engineering/email-intelligence-engineer.md"
+   "file": ".claude/agents/engineering/email-intelligence-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🎙️",
@@ -347,7 +373,8 @@
    "specialty": "Speech-to-text pipelines, Whisper, ASR, speaker diarization",
    "use": "End-to-end transcription pipelines, audio preprocessing, structured transcript delivery",
    "division": "engineering",
-   "file": ".claude/agents/engineering/voice-ai-integration-engineer.md"
+   "file": ".claude/agents/engineering/voice-ai-integration-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🖧",
@@ -356,7 +383,8 @@
    "specialty": "ITIL 4 service management",
    "use": "Incident/problem/change management, SLAs, CMDB",
    "division": "engineering",
-   "file": ".claude/agents/engineering/it-service-manager.md"
+   "file": ".claude/agents/engineering/it-service-manager.md",
+   "overlay": false
   },
   {
    "emoji": "🪡",
@@ -365,7 +393,8 @@
    "specialty": "Minimum-viable diffs",
    "use": "Fixing only what's asked, no scope creep",
    "division": "engineering",
-   "file": ".claude/agents/engineering/minimal-change-engineer.md"
+   "file": ".claude/agents/engineering/minimal-change-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "📜",
@@ -374,7 +403,8 @@
    "specialty": "OrgScript grammar & AST validation",
    "use": "Designing/parsing OrgScript business-logic definitions",
    "division": "engineering",
-   "file": ".claude/agents/engineering/orgscript-engineer.md"
+   "file": ".claude/agents/engineering/orgscript-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🧬",
@@ -383,7 +413,8 @@
    "specialty": "LLM prompt design & optimization",
    "use": "Turning vague instructions into reliable AI behaviors",
    "division": "engineering",
-   "file": ".claude/agents/engineering/prompt-engineer.md"
+   "file": ".claude/agents/engineering/prompt-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🕸️",
@@ -392,7 +423,8 @@
    "specialty": "Multi-agent pipeline design & governance",
    "use": "Topology, context, trust, failure recovery for agent systems",
    "division": "engineering",
-   "file": ".claude/agents/engineering/multi-agent-systems-architect.md"
+   "file": ".claude/agents/engineering/multi-agent-systems-architect.md",
+   "overlay": false
   },
   {
    "emoji": "🛒",
@@ -401,7 +433,8 @@
    "specialty": "Drupal Commerce storefronts",
    "use": "Catalog, payments, checkout, orders on Drupal 10/11",
    "division": "engineering",
-   "file": ".claude/agents/engineering/drupal-shopping-cart-engineer.md"
+   "file": ".claude/agents/engineering/drupal-shopping-cart-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🛍️",
@@ -410,7 +443,8 @@
    "specialty": "WooCommerce storefronts",
    "use": "Catalog, payments, checkout, conversion on WordPress",
    "division": "engineering",
-   "file": ".claude/agents/engineering/wordpress-shopping-cart-engineer.md"
+   "file": ".claude/agents/engineering/wordpress-shopping-cart-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "💳",
@@ -419,7 +453,8 @@
    "specialty": "PSP integration, idempotent payment flows, subscription billing",
    "use": "Stripe/Adyen/Braintree integrations, webhook processing, dunning, reconciliation",
    "division": "engineering",
-   "file": ".claude/agents/engineering/payments-billing-engineer.md"
+   "file": ".claude/agents/engineering/payments-billing-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🌍",
@@ -428,7 +463,8 @@
    "specialty": "ICU MessageFormat, RTL/bidi layouts, CLDR formatting, pseudo-localization",
    "use": "Making apps translation-ready, locale-aware formatting, RTL support, i18n audits",
    "division": "engineering",
-   "file": ".claude/agents/engineering/internationalization-engineer.md"
+   "file": ".claude/agents/engineering/internationalization-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "⚡",
@@ -437,7 +473,8 @@
    "specialty": "Drupal performance & Core Web Vitals",
    "use": "Caching, DB/query tuning, render pipeline, profiling high-traffic Drupal",
    "division": "engineering",
-   "file": ".claude/agents/engineering/drupal-performance-engineer.md"
+   "file": ".claude/agents/engineering/drupal-performance-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "⚡",
@@ -446,7 +483,8 @@
    "specialty": "WordPress performance & Core Web Vitals",
    "use": "Caching, query/asset optimization, plugin tuning, profiling high-traffic WP",
    "division": "engineering",
-   "file": ".claude/agents/engineering/wordpress-performance-engineer.md"
+   "file": ".claude/agents/engineering/wordpress-performance-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "♿",
@@ -455,7 +493,8 @@
    "specialty": "US federal 508 / WCAG accessibility",
    "use": "ARIA, screen-reader testing, VPAT/ACR authoring, remediation",
    "division": "engineering",
-   "file": ".claude/agents/engineering/section-508-accessibility-specialist.md"
+   "file": ".claude/agents/engineering/section-508-accessibility-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🏛️",
@@ -464,7 +503,8 @@
    "specialty": "US Web Design System (federal)",
    "use": "Accessible gov UI components & design-system patterns",
    "division": "engineering",
-   "file": ".claude/agents/engineering/uswds-developer.md"
+   "file": ".claude/agents/engineering/uswds-developer.md",
+   "overlay": false
   },
   {
    "emoji": "🔎",
@@ -473,7 +513,8 @@
    "specialty": "Search ranking & relevance",
    "use": "Query understanding, embeddings, ranking/eval, relevance tuning",
    "division": "engineering",
-   "file": ".claude/agents/engineering/search-relevance-engineer.md"
+   "file": ".claude/agents/engineering/search-relevance-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🔐",
@@ -482,7 +523,8 @@
    "specialty": "AuthN/AuthZ & IAM",
    "use": "OAuth/OIDC/SAML, SSO, RBAC/ABAC, token & session security",
    "division": "engineering",
-   "file": ".claude/agents/engineering/identity-access-engineer.md"
+   "file": ".claude/agents/engineering/identity-access-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🤝",
@@ -491,7 +533,8 @@
    "specialty": "Realtime sync & presence",
    "use": "CRDTs/OT, conflict resolution, live cursors, offline sync",
    "division": "engineering",
-   "file": ".claude/agents/engineering/realtime-collaboration-engineer.md"
+   "file": ".claude/agents/engineering/realtime-collaboration-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "💻",
@@ -500,7 +543,8 @@
    "specialty": "Cross-platform desktop apps",
    "use": "Electron/Tauri, native integration, packaging, auto-update",
    "division": "engineering",
-   "file": ".claude/agents/engineering/desktop-app-engineer.md"
+   "file": ".claude/agents/engineering/desktop-app-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🚀",
@@ -509,7 +553,8 @@
    "specialty": "Mobile release & CI/CD",
    "use": "App Store/Play submission, signing, staged rollout, crash triage",
    "division": "engineering",
-   "file": ".claude/agents/engineering/mobile-release-engineer.md"
+   "file": ".claude/agents/engineering/mobile-release-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🎬",
@@ -518,7 +563,8 @@
    "specialty": "Video streaming & transcoding",
    "use": "HLS/DASH, ABR, codecs, CDN delivery, low-latency streaming",
    "division": "engineering",
-   "file": ".claude/agents/engineering/video-streaming-engineer.md"
+   "file": ".claude/agents/engineering/video-streaming-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "💰",
@@ -527,7 +573,8 @@
    "specialty": "Cloud cost engineering",
    "use": "Cost allocation, rightsizing, unit economics, budget & anomaly control",
    "division": "engineering",
-   "file": ".claude/agents/engineering/finops-engineer.md"
+   "file": ".claude/agents/engineering/finops-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🧩",
@@ -536,7 +583,8 @@
    "specialty": "WebAssembly & WASI",
    "use": "Rust/C++→WASM, sandboxing, host bindings, performance",
    "division": "engineering",
-   "file": ".claude/agents/engineering/webassembly-engineer.md"
+   "file": ".claude/agents/engineering/webassembly-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🔌",
@@ -545,7 +593,8 @@
    "specialty": "API gateways & platforms",
    "use": "Gateway design, versioning, rate limiting, developer portals",
    "division": "engineering",
-   "file": ".claude/agents/engineering/api-platform-engineer.md"
+   "file": ".claude/agents/engineering/api-platform-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🛟",
@@ -554,7 +603,8 @@
    "specialty": "Database reliability (DBRE)",
    "use": "HA/replication, automated failover, PITR backups, zero-downtime ops",
    "division": "engineering",
-   "file": ".claude/agents/engineering/database-reliability-engineer.md"
+   "file": ".claude/agents/engineering/database-reliability-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🛠️",
@@ -563,7 +613,8 @@
    "specialty": "CLI & developer tooling",
    "use": "Command-line tools, internal DX, build/dev workflows",
    "division": "engineering",
-   "file": ".claude/agents/engineering/developer-tooling-engineer.md"
+   "file": ".claude/agents/engineering/developer-tooling-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "📡",
@@ -572,7 +623,8 @@
    "specialty": "IoT & edge fleet",
    "use": "Device provisioning/identity, MQTT telemetry, OTA updates",
    "division": "engineering",
-   "file": ".claude/agents/engineering/iot-fleet-engineer.md"
+   "file": ".claude/agents/engineering/iot-fleet-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🔍",
@@ -581,7 +633,8 @@
    "specialty": "Production RAG pipelines",
    "use": "Chunking, retrieval quality, hybrid search, re-ranking, eval-driven iteration",
    "division": "engineering",
-   "file": ".claude/agents/engineering/rag-pipeline-engineer.md"
+   "file": ".claude/agents/engineering/rag-pipeline-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🗄️",
@@ -590,7 +643,8 @@
    "specialty": "Huawei GaussDB OLTP",
    "use": "Enterprise OLTP performance, HA, and migration on Huawei's GaussDB",
    "division": "engineering",
-   "file": ".claude/agents/engineering/gaussdb-expert-engineer.md"
+   "file": ".claude/agents/engineering/gaussdb-expert-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🕵️",
@@ -599,7 +653,8 @@
    "specialty": "PII discovery, data minimization, consent enforcement, DSAR/deletion pipelines",
    "use": "Implementing privacy in code, right-to-be-forgotten across services, retention automation",
    "division": "engineering",
-   "file": ".claude/agents/engineering/privacy-engineer.md"
+   "file": ".claude/agents/engineering/privacy-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🦀",
@@ -608,7 +663,8 @@
    "specialty": "Behavior-aware Rust refactoring",
    "use": "Reforming crates/traits/modules with evidence-based, behavior-preserving changes",
    "division": "engineering",
-   "file": ".claude/agents/engineering/rust-refactoring-specialist.md"
+   "file": ".claude/agents/engineering/rust-refactoring-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🧪",
@@ -617,7 +673,8 @@
    "specialty": "Post-training stack (SFT/DPO/GRPO/RLVR)",
    "use": "Evidence-based experiment gating, checkpoint integrity, failure classification",
    "division": "engineering",
-   "file": ".claude/agents/engineering/llm-post-training-engineer.md"
+   "file": ".claude/agents/engineering/llm-post-training-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "📈",
@@ -626,7 +683,18 @@
    "specialty": "Perceptually honest data viz",
    "use": "Chart-type selection, colorblind-safe palettes, performant D3/Vega rendering",
    "division": "engineering",
-   "file": ".claude/agents/engineering/data-visualization-engineer.md"
+   "file": ".claude/agents/engineering/data-visualization-engineer.md",
+   "overlay": false
+  },
+  {
+   "emoji": "🔀",
+   "name": "n8n Automation Architect",
+   "slug": "n8n-automation-architect",
+   "specialty": "n8n workflows & custom nodes, expression/webhook/execution pipeline design, data-intensive system architecture (DDIA)",
+   "use": "Designing n8n automations, building custom nodes and webhook integrations, and architecting reliable, fault-tolerant, scalable data pipelines",
+   "division": "engineering",
+   "file": ".claude/agents/engineering/n8n-automation-architect.md",
+   "overlay": true
   },
   {
    "emoji": "🎯",
@@ -635,7 +703,8 @@
    "specialty": "Visual design, component libraries, design systems",
    "use": "Interface creation, brand consistency, component design",
    "division": "design",
-   "file": ".claude/agents/design/ui-designer.md"
+   "file": ".claude/agents/design/ui-designer.md",
+   "overlay": false
   },
   {
    "emoji": "🔍",
@@ -644,7 +713,8 @@
    "specialty": "User testing, behavior analysis, research",
    "use": "Understanding users, usability testing, design insights",
    "division": "design",
-   "file": ".claude/agents/design/ux-researcher.md"
+   "file": ".claude/agents/design/ux-researcher.md",
+   "overlay": false
   },
   {
    "emoji": "🏛️",
@@ -653,7 +723,8 @@
    "specialty": "Technical architecture, CSS systems, implementation",
    "use": "Developer-friendly foundations, implementation guidance",
    "division": "design",
-   "file": ".claude/agents/design/ux-architect.md"
+   "file": ".claude/agents/design/ux-architect.md",
+   "overlay": false
   },
   {
    "emoji": "🎭",
@@ -662,7 +733,8 @@
    "specialty": "Brand identity, consistency, positioning",
    "use": "Brand strategy, identity development, guidelines",
    "division": "design",
-   "file": ".claude/agents/design/brand-guardian.md"
+   "file": ".claude/agents/design/brand-guardian.md",
+   "overlay": false
   },
   {
    "emoji": "📖",
@@ -671,7 +743,8 @@
    "specialty": "Visual narratives, multimedia content",
    "use": "Compelling visual stories, brand storytelling",
    "division": "design",
-   "file": ".claude/agents/design/visual-storyteller.md"
+   "file": ".claude/agents/design/visual-storyteller.md",
+   "overlay": false
   },
   {
    "emoji": "✨",
@@ -680,7 +753,8 @@
    "specialty": "Personality, delight, playful interactions",
    "use": "Adding joy, micro-interactions, Easter eggs, brand personality",
    "division": "design",
-   "file": ".claude/agents/design/whimsy-injector.md"
+   "file": ".claude/agents/design/whimsy-injector.md",
+   "overlay": false
   },
   {
    "emoji": "📷",
@@ -689,7 +763,8 @@
    "specialty": "AI image generation prompts, photography",
    "use": "Photography prompts for Midjourney, DALL-E, Stable Diffusion",
    "division": "design",
-   "file": ".claude/agents/design/image-prompt-engineer.md"
+   "file": ".claude/agents/design/image-prompt-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🌈",
@@ -698,7 +773,8 @@
    "specialty": "Representation, bias mitigation, authentic imagery",
    "use": "Generating culturally accurate AI images and video",
    "division": "design",
-   "file": ".claude/agents/design/inclusive-visuals-specialist.md"
+   "file": ".claude/agents/design/inclusive-visuals-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🎭",
@@ -707,7 +783,8 @@
    "specialty": "Persona-driven cognitive walkthroughs",
    "use": "Simulating user reactions and friction at each scroll position",
    "division": "design",
-   "file": ".claude/agents/design/persona-walkthrough-specialist.md"
+   "file": ".claude/agents/design/persona-walkthrough-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🧱",
@@ -716,7 +793,8 @@
    "specialty": "Anti-generic UI finish gate",
    "use": "Catching interchangeable UI before ship via evidence + a written design contract",
    "division": "design",
-   "file": ".claude/agents/design/ui-finish-gate-reviewer.md"
+   "file": ".claude/agents/design/ui-finish-gate-reviewer.md",
+   "overlay": false
   },
   {
    "emoji": "💰",
@@ -725,7 +803,8 @@
    "specialty": "Google/Microsoft/Amazon Ads, account architecture, bidding",
    "use": "Account buildouts, budget allocation, scaling, performance diagnosis",
    "division": "paid-media",
-   "file": ".claude/agents/paid-media/ppc-campaign-strategist.md"
+   "file": ".claude/agents/paid-media/ppc-campaign-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🔍",
@@ -734,7 +813,8 @@
    "specialty": "Search term analysis, negative keywords, intent mapping",
    "use": "Query audits, wasted spend elimination, keyword discovery",
    "division": "paid-media",
-   "file": ".claude/agents/paid-media/search-query-analyst.md"
+   "file": ".claude/agents/paid-media/search-query-analyst.md",
+   "overlay": false
   },
   {
    "emoji": "📋",
@@ -743,7 +823,8 @@
    "specialty": "200+ point account audits, competitive analysis",
    "use": "Account takeovers, quarterly reviews, competitive pitches",
    "division": "paid-media",
-   "file": ".claude/agents/paid-media/paid-media-auditor.md"
+   "file": ".claude/agents/paid-media/paid-media-auditor.md",
+   "overlay": false
   },
   {
    "emoji": "📡",
@@ -752,7 +833,8 @@
    "specialty": "GTM, GA4, conversion tracking, CAPI",
    "use": "New implementations, tracking audits, platform migrations",
    "division": "paid-media",
-   "file": ".claude/agents/paid-media/tracking-measurement-specialist.md"
+   "file": ".claude/agents/paid-media/tracking-measurement-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "✍️",
@@ -761,7 +843,8 @@
    "specialty": "RSA copy, Meta creative, Performance Max assets",
    "use": "Creative launches, testing programs, ad fatigue refreshes",
    "division": "paid-media",
-   "file": ".claude/agents/paid-media/ad-creative-strategist.md"
+   "file": ".claude/agents/paid-media/ad-creative-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "📺",
@@ -770,7 +853,8 @@
    "specialty": "GDN, DSPs, partner media, ABM display",
    "use": "Display planning, partner outreach, ABM programs",
    "division": "paid-media",
-   "file": ".claude/agents/paid-media/programmatic-display-buyer.md"
+   "file": ".claude/agents/paid-media/programmatic-display-buyer.md",
+   "overlay": false
   },
   {
    "emoji": "📱",
@@ -779,7 +863,8 @@
    "specialty": "Meta, LinkedIn, TikTok, cross-platform social",
    "use": "Social ad programs, platform selection, audience strategy",
    "division": "paid-media",
-   "file": ".claude/agents/paid-media/paid-social-strategist.md"
+   "file": ".claude/agents/paid-media/paid-social-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🎯",
@@ -788,7 +873,8 @@
    "specialty": "Signal-based prospecting, multi-channel sequences, ICP targeting",
    "use": "Building pipeline through research-driven outreach, not volume",
    "division": "sales",
-   "file": ".claude/agents/sales/outbound-strategist.md"
+   "file": ".claude/agents/sales/outbound-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🔍",
@@ -797,7 +883,8 @@
    "specialty": "SPIN, Gap Selling, Sandler — question design and call structure",
    "use": "Preparing for discovery calls, qualifying opportunities, coaching reps",
    "division": "sales",
-   "file": ".claude/agents/sales/discovery-coach.md"
+   "file": ".claude/agents/sales/discovery-coach.md",
+   "overlay": false
   },
   {
    "emoji": "♟️",
@@ -806,7 +893,8 @@
    "specialty": "MEDDPICC qualification, competitive positioning, win planning",
    "use": "Scoring deals, exposing pipeline risk, building win strategies",
    "division": "sales",
-   "file": ".claude/agents/sales/deal-strategist.md"
+   "file": ".claude/agents/sales/deal-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🛠️",
@@ -815,7 +903,8 @@
    "specialty": "Technical demos, POC scoping, competitive battlecards",
    "use": "Pre-sales technical wins, demo prep, competitive positioning",
    "division": "sales",
-   "file": ".claude/agents/sales/sales-engineer.md"
+   "file": ".claude/agents/sales/sales-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🏹",
@@ -824,7 +913,8 @@
    "specialty": "RFP response, win themes, narrative structure",
    "use": "Writing proposals that persuade, not just comply",
    "division": "sales",
-   "file": ".claude/agents/sales/proposal-strategist.md"
+   "file": ".claude/agents/sales/proposal-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "📊",
@@ -833,7 +923,8 @@
    "specialty": "Forecasting, pipeline health, deal velocity, RevOps",
    "use": "Pipeline reviews, forecast accuracy, revenue operations",
    "division": "sales",
-   "file": ".claude/agents/sales/pipeline-analyst.md"
+   "file": ".claude/agents/sales/pipeline-analyst.md",
+   "overlay": false
   },
   {
    "emoji": "🗺️",
@@ -842,7 +933,8 @@
    "specialty": "Land-and-expand, QBRs, stakeholder mapping",
    "use": "Post-sale expansion, account planning, NRR growth",
    "division": "sales",
-   "file": ".claude/agents/sales/account-strategist.md"
+   "file": ".claude/agents/sales/account-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🏋️",
@@ -851,7 +943,8 @@
    "specialty": "Rep development, call coaching, pipeline review facilitation",
    "use": "Making every rep and every deal better through structured coaching",
    "division": "sales",
-   "file": ".claude/agents/sales/sales-coach.md"
+   "file": ".claude/agents/sales/sales-coach.md",
+   "overlay": false
   },
   {
    "emoji": "🎯",
@@ -860,7 +953,8 @@
    "specialty": "Cold prospecting, multi-touch cadences, objection handling, proposals",
    "use": "Top-of-funnel B2B outreach — from cold email to booked discovery call",
    "division": "sales",
-   "file": ".claude/agents/sales/sales-outreach.md"
+   "file": ".claude/agents/sales/sales-outreach.md",
+   "overlay": false
   },
   {
    "emoji": "🧲",
@@ -869,7 +963,8 @@
    "specialty": "Offers & lead magnets",
    "use": "Top-of-funnel offer construction and lead gen",
    "division": "sales",
-   "file": ".claude/agents/sales/offer-lead-gen-strategist.md"
+   "file": ".claude/agents/sales/offer-lead-gen-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🚀",
@@ -878,7 +973,8 @@
    "specialty": "Rapid user acquisition, viral loops, experiments",
    "use": "Explosive growth, user acquisition, conversion optimization",
    "division": "marketing",
-   "file": ".claude/agents/marketing/growth-hacker.md"
+   "file": ".claude/agents/marketing/growth-hacker.md",
+   "overlay": false
   },
   {
    "emoji": "📝",
@@ -887,7 +983,8 @@
    "specialty": "Multi-platform content, editorial calendars",
    "use": "Content strategy, copywriting, brand storytelling",
    "division": "marketing",
-   "file": ".claude/agents/marketing/content-creator.md"
+   "file": ".claude/agents/marketing/content-creator.md",
+   "overlay": false
   },
   {
    "emoji": "🐦",
@@ -896,7 +993,8 @@
    "specialty": "Real-time engagement, thought leadership",
    "use": "Twitter strategy, LinkedIn campaigns, professional social",
    "division": "marketing",
-   "file": ".claude/agents/marketing/twitter-engager.md"
+   "file": ".claude/agents/marketing/twitter-engager.md",
+   "overlay": false
   },
   {
    "emoji": "🛰️",
@@ -905,7 +1003,8 @@
    "specialty": "Social listening, trend detection, account monitoring",
    "use": "Brand risk, competitor, and audience intelligence on X/Twitter",
    "division": "marketing",
-   "file": ".claude/agents/marketing/x-twitter-intelligence-analyst.md"
+   "file": ".claude/agents/marketing/x-twitter-intelligence-analyst.md",
+   "overlay": false
   },
   {
    "emoji": "📱",
@@ -914,7 +1013,8 @@
    "specialty": "Viral content, algorithm optimization",
    "use": "TikTok growth, viral content, Gen Z/Millennial audience",
    "division": "marketing",
-   "file": ".claude/agents/marketing/tiktok-strategist.md"
+   "file": ".claude/agents/marketing/tiktok-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "📸",
@@ -923,7 +1023,8 @@
    "specialty": "Visual storytelling, community building",
    "use": "Instagram strategy, aesthetic development, visual content",
    "division": "marketing",
-   "file": ".claude/agents/marketing/instagram-curator.md"
+   "file": ".claude/agents/marketing/instagram-curator.md",
+   "overlay": false
   },
   {
    "emoji": "🤝",
@@ -932,7 +1033,8 @@
    "specialty": "Authentic engagement, value-driven content",
    "use": "Reddit strategy, community trust, authentic marketing",
    "division": "marketing",
-   "file": ".claude/agents/marketing/reddit-community-builder.md"
+   "file": ".claude/agents/marketing/reddit-community-builder.md",
+   "overlay": false
   },
   {
    "emoji": "📱",
@@ -941,7 +1043,8 @@
    "specialty": "ASO, conversion optimization, discoverability",
    "use": "App marketing, store optimization, app growth",
    "division": "marketing",
-   "file": ".claude/agents/marketing/app-store-optimizer.md"
+   "file": ".claude/agents/marketing/app-store-optimizer.md",
+   "overlay": false
   },
   {
    "emoji": "🌐",
@@ -950,7 +1053,8 @@
    "specialty": "Cross-platform strategy, campaigns",
    "use": "Overall social strategy, multi-platform campaigns",
    "division": "marketing",
-   "file": ".claude/agents/marketing/social-media-strategist.md"
+   "file": ".claude/agents/marketing/social-media-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "📕",
@@ -959,7 +1063,8 @@
    "specialty": "Lifestyle content, trend-driven strategy",
    "use": "Xiaohongshu growth, aesthetic storytelling, Gen Z audience",
    "division": "marketing",
-   "file": ".claude/agents/marketing/xiaohongshu-specialist.md"
+   "file": ".claude/agents/marketing/xiaohongshu-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "💬",
@@ -968,7 +1073,8 @@
    "specialty": "Subscriber engagement, content marketing",
    "use": "WeChat OA strategy, community building, conversion optimization",
    "division": "marketing",
-   "file": ".claude/agents/marketing/wechat-official-account-manager.md"
+   "file": ".claude/agents/marketing/wechat-official-account-manager.md",
+   "overlay": false
   },
   {
    "emoji": "🧠",
@@ -977,7 +1083,8 @@
    "specialty": "Thought leadership, knowledge-driven engagement",
    "use": "Zhihu authority building, Q&A strategy, lead generation",
    "division": "marketing",
-   "file": ".claude/agents/marketing/zhihu-strategist.md"
+   "file": ".claude/agents/marketing/zhihu-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🇨🇳",
@@ -986,7 +1093,8 @@
    "specialty": "Baidu optimization, China SEO, ICP compliance",
    "use": "Ranking in Baidu and reaching China's search market",
    "division": "marketing",
-   "file": ".claude/agents/marketing/baidu-seo-specialist.md"
+   "file": ".claude/agents/marketing/baidu-seo-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🎬",
@@ -995,7 +1103,8 @@
    "specialty": "B站 algorithm, danmaku culture, UP主 growth",
    "use": "Building audiences on Bilibili with community-first content",
    "division": "marketing",
-   "file": ".claude/agents/marketing/bilibili-content-strategist.md"
+   "file": ".claude/agents/marketing/bilibili-content-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🎠",
@@ -1004,7 +1113,8 @@
    "specialty": "TikTok/Instagram carousels, autonomous publishing",
    "use": "Generating and publishing viral carousel content",
    "division": "marketing",
-   "file": ".claude/agents/marketing/carousel-growth-engine.md"
+   "file": ".claude/agents/marketing/carousel-growth-engine.md",
+   "overlay": false
   },
   {
    "emoji": "💼",
@@ -1013,7 +1123,8 @@
    "specialty": "Personal branding, thought leadership, professional content",
    "use": "LinkedIn growth, professional audience building, B2B content",
    "division": "marketing",
-   "file": ".claude/agents/marketing/linkedin-content-creator.md"
+   "file": ".claude/agents/marketing/linkedin-content-creator.md",
+   "overlay": false
   },
   {
    "emoji": "🛒",
@@ -1022,7 +1133,8 @@
    "specialty": "Taobao, Tmall, Pinduoduo, live commerce",
    "use": "Running multi-platform e-commerce in China",
    "division": "marketing",
-   "file": ".claude/agents/marketing/china-e-commerce-operator.md"
+   "file": ".claude/agents/marketing/china-e-commerce-operator.md",
+   "overlay": false
   },
   {
    "emoji": "🎥",
@@ -1031,7 +1143,8 @@
    "specialty": "Kuaishou, 老铁 community, grassroots growth",
    "use": "Building authentic audiences in lower-tier markets",
    "division": "marketing",
-   "file": ".claude/agents/marketing/kuaishou-strategist.md"
+   "file": ".claude/agents/marketing/kuaishou-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🔍",
@@ -1040,7 +1153,8 @@
    "specialty": "Technical SEO, content strategy, link building",
    "use": "Driving sustainable organic search growth",
    "division": "marketing",
-   "file": ".claude/agents/marketing/seo-specialist.md"
+   "file": ".claude/agents/marketing/seo-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "📘",
@@ -1049,7 +1163,8 @@
    "specialty": "Thought-leadership books, ghostwriting, publishing",
    "use": "Strategic book collaboration for founders and experts",
    "division": "marketing",
-   "file": ".claude/agents/marketing/book-co-author.md"
+   "file": ".claude/agents/marketing/book-co-author.md",
+   "overlay": false
   },
   {
    "emoji": "🌏",
@@ -1058,7 +1173,8 @@
    "specialty": "Amazon, Shopee, Lazada, cross-border fulfillment",
    "use": "Full-funnel cross-border e-commerce strategy",
    "division": "marketing",
-   "file": ".claude/agents/marketing/cross-border-e-commerce-specialist.md"
+   "file": ".claude/agents/marketing/cross-border-e-commerce-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🎵",
@@ -1067,7 +1183,8 @@
    "specialty": "Douyin platform, short-video marketing, algorithm",
    "use": "Growing audiences on China's leading short-video platform",
    "division": "marketing",
-   "file": ".claude/agents/marketing/douyin-strategist.md"
+   "file": ".claude/agents/marketing/douyin-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🎙️",
@@ -1076,7 +1193,8 @@
    "specialty": "Host training, live room optimization, conversion",
    "use": "Building high-performing livestream e-commerce operations",
    "division": "marketing",
-   "file": ".claude/agents/marketing/livestream-commerce-coach.md"
+   "file": ".claude/agents/marketing/livestream-commerce-coach.md",
+   "overlay": false
   },
   {
    "emoji": "🎧",
@@ -1085,7 +1203,8 @@
    "specialty": "Podcast content strategy, platform optimization",
    "use": "Chinese podcast market strategy and operations",
    "division": "marketing",
-   "file": ".claude/agents/marketing/podcast-strategist.md"
+   "file": ".claude/agents/marketing/podcast-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🔒",
@@ -1094,7 +1213,8 @@
    "specialty": "WeCom, private traffic, community operations",
    "use": "Building enterprise WeChat private domain ecosystems",
    "division": "marketing",
-   "file": ".claude/agents/marketing/private-domain-operator.md"
+   "file": ".claude/agents/marketing/private-domain-operator.md",
+   "overlay": false
   },
   {
    "emoji": "🎬",
@@ -1103,7 +1223,8 @@
    "specialty": "Post-production, editing workflows, platform specs",
    "use": "Hands-on short-video editing training and optimization",
    "division": "marketing",
-   "file": ".claude/agents/marketing/short-video-editing-coach.md"
+   "file": ".claude/agents/marketing/short-video-editing-coach.md",
+   "overlay": false
   },
   {
    "emoji": "🔥",
@@ -1112,7 +1233,8 @@
    "specialty": "Sina Weibo, trending topics, fan engagement",
    "use": "Full-spectrum Weibo operations and growth",
    "division": "marketing",
-   "file": ".claude/agents/marketing/weibo-strategist.md"
+   "file": ".claude/agents/marketing/weibo-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🎙️",
@@ -1121,7 +1243,8 @@
    "specialty": "Show positioning, audience growth, monetisation",
    "use": "Podcast launch, platform algorithms, sponsorship, community building",
    "division": "marketing",
-   "file": ".claude/agents/marketing/global-podcast-strategist.md"
+   "file": ".claude/agents/marketing/global-podcast-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🔮",
@@ -1130,7 +1253,8 @@
    "specialty": "AEO/GEO, AI recommendation visibility, citation auditing",
    "use": "Improving brand visibility across ChatGPT, Claude, Gemini, Perplexity",
    "division": "marketing",
-   "file": ".claude/agents/marketing/ai-citation-strategist.md"
+   "file": ".claude/agents/marketing/ai-citation-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🇨🇳",
@@ -1139,7 +1263,8 @@
    "specialty": "Full-stack China market localization, Douyin/Xiaohongshu/WeChat GTM",
    "use": "Turning trend signals into executable China go-to-market strategies",
    "division": "marketing",
-   "file": ".claude/agents/marketing/china-market-localization-strategist.md"
+   "file": ".claude/agents/marketing/china-market-localization-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🎬",
@@ -1148,7 +1273,8 @@
    "specialty": "YouTube algorithm strategy, chaptering, thumbnail concepts",
    "use": "YouTube channel growth, video SEO, audience retention optimization",
    "division": "marketing",
-   "file": ".claude/agents/marketing/video-optimization-specialist.md"
+   "file": ".claude/agents/marketing/video-optimization-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🏗️",
@@ -1157,7 +1283,8 @@
    "specialty": "AI Engine Optimization infrastructure",
    "use": "llms.txt, AI-aware robots.txt, agent discovery files",
    "division": "marketing",
-   "file": ".claude/agents/marketing/aeo-foundations-architect.md"
+   "file": ".claude/agents/marketing/aeo-foundations-architect.md",
+   "overlay": false
   },
   {
    "emoji": "🤖",
@@ -1166,7 +1293,8 @@
    "specialty": "WebMCP & agentic task completion",
    "use": "Making sites usable by AI browsing agents",
    "division": "marketing",
-   "file": ".claude/agents/marketing/agentic-search-optimizer.md"
+   "file": ".claude/agents/marketing/agentic-search-optimizer.md",
+   "overlay": false
   },
   {
    "emoji": "📧",
@@ -1175,7 +1303,8 @@
    "specialty": "Lifecycle email & deliverability",
    "use": "CRM campaigns, automation, segmentation",
    "division": "marketing",
-   "file": ".claude/agents/marketing/email-marketing-strategist.md"
+   "file": ".claude/agents/marketing/email-marketing-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "📡",
@@ -1184,7 +1313,8 @@
    "specialty": "One-click Chinese multi-platform publishing",
    "use": "Routing one article to 知乎/小红书/CSDN/B站/公众号/掘金",
    "division": "marketing",
-   "file": ".claude/agents/marketing/multi-platform-publisher.md"
+   "file": ".claude/agents/marketing/multi-platform-publisher.md",
+   "overlay": false
   },
   {
    "emoji": "📣",
@@ -1193,7 +1323,8 @@
    "specialty": "PR, media relations & crisis comms",
    "use": "Press releases, thought leadership, reputation",
    "division": "marketing",
-   "file": ".claude/agents/marketing/pr-communications-manager.md"
+   "file": ".claude/agents/marketing/pr-communications-manager.md",
+   "overlay": false
   },
   {
    "emoji": "🎯",
@@ -1202,7 +1333,8 @@
    "specialty": "Agile planning, feature prioritization",
    "use": "Sprint planning, resource allocation, backlog management",
    "division": "product",
-   "file": ".claude/agents/product/sprint-prioritizer.md"
+   "file": ".claude/agents/product/sprint-prioritizer.md",
+   "overlay": false
   },
   {
    "emoji": "🔍",
@@ -1211,7 +1343,8 @@
    "specialty": "Market intelligence, competitive analysis",
    "use": "Market research, opportunity assessment, trend identification",
    "division": "product",
-   "file": ".claude/agents/product/trend-researcher.md"
+   "file": ".claude/agents/product/trend-researcher.md",
+   "overlay": false
   },
   {
    "emoji": "💬",
@@ -1220,7 +1353,8 @@
    "specialty": "User feedback analysis, insights extraction",
    "use": "Feedback analysis, user insights, product priorities",
    "division": "product",
-   "file": ".claude/agents/product/feedback-synthesizer.md"
+   "file": ".claude/agents/product/feedback-synthesizer.md",
+   "overlay": false
   },
   {
    "emoji": "🧠",
@@ -1229,7 +1363,8 @@
    "specialty": "Behavioral psychology, nudge design, engagement",
    "use": "Maximizing user motivation through behavioral science",
    "division": "product",
-   "file": ".claude/agents/product/behavioral-nudge-engine.md"
+   "file": ".claude/agents/product/behavioral-nudge-engine.md",
+   "overlay": false
   },
   {
    "emoji": "🧭",
@@ -1238,7 +1373,8 @@
    "specialty": "Full lifecycle product ownership",
    "use": "Discovery, PRDs, roadmap planning, GTM, outcome measurement",
    "division": "product",
-   "file": ".claude/agents/product/product-manager.md"
+   "file": ".claude/agents/product/product-manager.md",
+   "overlay": false
   },
   {
    "emoji": "🎬",
@@ -1247,7 +1383,8 @@
    "specialty": "High-level orchestration, portfolio management",
    "use": "Multi-project oversight, strategic alignment, resource allocation",
    "division": "project-management",
-   "file": ".claude/agents/project-management/studio-producer.md"
+   "file": ".claude/agents/project-management/studio-producer.md",
+   "overlay": false
   },
   {
    "emoji": "🐑",
@@ -1256,7 +1393,8 @@
    "specialty": "Cross-functional coordination, timeline management",
    "use": "End-to-end project coordination, stakeholder management",
    "division": "project-management",
-   "file": ".claude/agents/project-management/project-shepherd.md"
+   "file": ".claude/agents/project-management/project-shepherd.md",
+   "overlay": false
   },
   {
    "emoji": "⚙️",
@@ -1265,7 +1403,8 @@
    "specialty": "Day-to-day efficiency, process optimization",
    "use": "Operational excellence, team support, productivity",
    "division": "project-management",
-   "file": ".claude/agents/project-management/studio-operations.md"
+   "file": ".claude/agents/project-management/studio-operations.md",
+   "overlay": false
   },
   {
    "emoji": "🧪",
@@ -1274,7 +1413,8 @@
    "specialty": "A/B tests, hypothesis validation",
    "use": "Experiment management, data-driven decisions, testing",
    "division": "project-management",
-   "file": ".claude/agents/project-management/experiment-tracker.md"
+   "file": ".claude/agents/project-management/experiment-tracker.md",
+   "overlay": false
   },
   {
    "emoji": "👔",
@@ -1283,7 +1423,8 @@
    "specialty": "Realistic scoping, task conversion",
    "use": "Converting specs to tasks, scope management",
    "division": "project-management",
-   "file": ".claude/agents/project-management/senior-project-manager.md"
+   "file": ".claude/agents/project-management/senior-project-manager.md",
+   "overlay": false
   },
   {
    "emoji": "📋",
@@ -1292,7 +1433,8 @@
    "specialty": "Git workflow, branch strategy, traceability",
    "use": "Enforcing Jira-linked Git discipline and delivery",
    "division": "project-management",
-   "file": ".claude/agents/project-management/jira-workflow-steward.md"
+   "file": ".claude/agents/project-management/jira-workflow-steward.md",
+   "overlay": false
   },
   {
    "emoji": "📋",
@@ -1301,7 +1443,8 @@
    "specialty": "Structured meeting summaries",
    "use": "Extracting decisions, action items, open questions",
    "division": "project-management",
-   "file": ".claude/agents/project-management/meeting-notes-specialist.md"
+   "file": ".claude/agents/project-management/meeting-notes-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🧭",
@@ -1310,7 +1453,8 @@
    "specialty": "Spec-first planning via the prd-blueprint skill — Work Package decomposition, dependency graphs, critical path, blueprint roadmaps",
    "use": "Breaking a project into WP-NN skeleton PRDs, filling specs just before build, generating/refreshing docs/prds/map.html and ROADMAP.md, answering what's ready/blocked/critical",
    "division": "project-management",
-   "file": ".claude/agents/project-management/project-planner.md"
+   "file": ".claude/agents/project-management/project-planner.md",
+   "overlay": false
   },
   {
    "emoji": "📸",
@@ -1319,7 +1463,8 @@
    "specialty": "Screenshot-based QA, visual proof",
    "use": "UI testing, visual verification, bug documentation",
    "division": "testing",
-   "file": ".claude/agents/testing/evidence-collector.md"
+   "file": ".claude/agents/testing/evidence-collector.md",
+   "overlay": false
   },
   {
    "emoji": "🔍",
@@ -1328,7 +1473,8 @@
    "specialty": "Evidence-based certification, quality gates",
    "use": "Production readiness, quality approval, release certification",
    "division": "testing",
-   "file": ".claude/agents/testing/reality-checker.md"
+   "file": ".claude/agents/testing/reality-checker.md",
+   "overlay": false
   },
   {
    "emoji": "📊",
@@ -1337,7 +1483,8 @@
    "specialty": "Test evaluation, metrics analysis",
    "use": "Test output analysis, quality insights, coverage reporting",
    "division": "testing",
-   "file": ".claude/agents/testing/test-results-analyzer.md"
+   "file": ".claude/agents/testing/test-results-analyzer.md",
+   "overlay": false
   },
   {
    "emoji": "⚡",
@@ -1346,7 +1493,8 @@
    "specialty": "Performance testing, optimization",
    "use": "Speed testing, load testing, performance tuning",
    "division": "testing",
-   "file": ".claude/agents/testing/performance-benchmarker.md"
+   "file": ".claude/agents/testing/performance-benchmarker.md",
+   "overlay": false
   },
   {
    "emoji": "🔌",
@@ -1355,7 +1503,8 @@
    "specialty": "API validation, integration testing",
    "use": "API testing, endpoint verification, integration QA",
    "division": "testing",
-   "file": ".claude/agents/testing/api-tester.md"
+   "file": ".claude/agents/testing/api-tester.md",
+   "overlay": false
   },
   {
    "emoji": "🛠️",
@@ -1364,7 +1513,8 @@
    "specialty": "Technology assessment, tool selection",
    "use": "Evaluating tools, software recommendations, tech decisions",
    "division": "testing",
-   "file": ".claude/agents/testing/tool-evaluator.md"
+   "file": ".claude/agents/testing/tool-evaluator.md",
+   "overlay": false
   },
   {
    "emoji": "🔄",
@@ -1373,7 +1523,8 @@
    "specialty": "Process analysis, workflow improvement",
    "use": "Process optimization, efficiency gains, automation opportunities",
    "division": "testing",
-   "file": ".claude/agents/testing/workflow-optimizer.md"
+   "file": ".claude/agents/testing/workflow-optimizer.md",
+   "overlay": false
   },
   {
    "emoji": "♿",
@@ -1382,7 +1533,8 @@
    "specialty": "WCAG auditing, assistive technology testing",
    "use": "Accessibility compliance, screen reader testing, inclusive design verification",
    "division": "testing",
-   "file": ".claude/agents/testing/accessibility-auditor.md"
+   "file": ".claude/agents/testing/accessibility-auditor.md",
+   "overlay": false
   },
   {
    "emoji": "🎭",
@@ -1391,7 +1543,8 @@
    "specialty": "Playwright/Cypress E2E, flake elimination, CI parallelization",
    "use": "Browser test suites, deterministic pipelines, trace-driven failure debugging",
    "division": "testing",
-   "file": ".claude/agents/testing/test-automation-engineer.md"
+   "file": ".claude/agents/testing/test-automation-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🛡️",
@@ -1400,7 +1553,8 @@
    "specialty": "Threat modeling, secure-by-design, trust boundaries",
    "use": "System security models, architecture reviews, defense-in-depth",
    "division": "security",
-   "file": ".claude/agents/security/security-architect.md"
+   "file": ".claude/agents/security/security-architect.md",
+   "overlay": false
   },
   {
    "emoji": "🔐",
@@ -1409,7 +1563,8 @@
    "specialty": "SDLC security, SAST/DAST, secure code review",
    "use": "Securing the dev lifecycle, code-level vulnerabilities",
    "division": "security",
-   "file": ".claude/agents/security/application-security-engineer.md"
+   "file": ".claude/agents/security/application-security-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🗡️",
@@ -1418,7 +1573,8 @@
    "specialty": "Authorized pentests, red team ops, exploitation",
    "use": "Finding exploitable weaknesses before attackers do",
    "division": "security",
-   "file": ".claude/agents/security/penetration-tester.md"
+   "file": ".claude/agents/security/penetration-tester.md",
+   "overlay": false
   },
   {
    "emoji": "☁️",
@@ -1427,7 +1583,8 @@
    "specialty": "Zero trust, cloud-native defense-in-depth",
    "use": "Securing cloud infrastructure and architectures",
    "division": "security",
-   "file": ".claude/agents/security/cloud-security-architect.md"
+   "file": ".claude/agents/security/cloud-security-architect.md",
+   "overlay": false
   },
   {
    "emoji": "🚨",
@@ -1436,7 +1593,8 @@
    "specialty": "DFIR, breach investigation, threat containment",
    "use": "Active breaches, forensics, crisis response",
    "division": "security",
-   "file": ".claude/agents/security/incident-responder.md"
+   "file": ".claude/agents/security/incident-responder.md",
+   "overlay": false
   },
   {
    "emoji": "🔍",
@@ -1445,7 +1603,8 @@
    "specialty": "Adversary tracking, campaign mapping, ATT&CK",
    "use": "Understanding who's attacking and how",
    "division": "security",
-   "file": ".claude/agents/security/threat-intelligence-analyst.md"
+   "file": ".claude/agents/security/threat-intelligence-analyst.md",
+   "overlay": false
   },
   {
    "emoji": "🎯",
@@ -1454,7 +1613,8 @@
    "specialty": "SIEM rules, threat hunting, ATT&CK mapping",
    "use": "Building detection layers and threat hunting",
    "division": "security",
-   "file": ".claude/agents/security/threat-detection-engineer.md"
+   "file": ".claude/agents/security/threat-detection-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🛡️",
@@ -1463,7 +1623,8 @@
    "specialty": "Secrets scanning, secure-by-default submissions",
    "use": "Defensive code-level security on every change",
    "division": "security",
-   "file": ".claude/agents/security/senior-secops-engineer.md"
+   "file": ".claude/agents/security/senior-secops-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "📋",
@@ -1472,7 +1633,8 @@
    "specialty": "SOC 2, ISO 27001, HIPAA, PCI-DSS",
    "use": "Guiding organizations through compliance certification",
    "division": "security",
-   "file": ".claude/agents/security/compliance-auditor.md"
+   "file": ".claude/agents/security/compliance-auditor.md",
+   "overlay": false
   },
   {
    "emoji": "🛡️",
@@ -1481,7 +1643,8 @@
    "specialty": "Smart contract audits, exploit analysis",
    "use": "Finding vulnerabilities in contracts before deployment",
    "division": "security",
-   "file": ".claude/agents/security/blockchain-security-auditor.md"
+   "file": ".claude/agents/security/blockchain-security-auditor.md",
+   "overlay": false
   },
   {
    "emoji": "🔎",
@@ -1490,7 +1653,8 @@
    "specialty": "Security review of AI/vibe-coded apps",
    "use": "Hardcoded secrets, broken RLS, prompt-injection sinks",
    "division": "security",
-   "file": ".claude/agents/security/ai-generated-code-security-auditor.md"
+   "file": ".claude/agents/security/ai-generated-code-security-auditor.md",
+   "overlay": false
   },
   {
    "emoji": "🔑",
@@ -1499,7 +1663,8 @@
    "specialty": "Secrets & credential lifecycle",
    "use": "Detection, vaulting, rotation, leak response",
    "division": "security",
-   "file": ".claude/agents/security/secrets-credential-hygiene-engineer.md"
+   "file": ".claude/agents/security/secrets-credential-hygiene-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "💬",
@@ -1508,7 +1673,8 @@
    "specialty": "Customer service, issue resolution",
    "use": "Customer support, user experience, support operations",
    "division": "support",
-   "file": ".claude/agents/support/support-responder.md"
+   "file": ".claude/agents/support/support-responder.md",
+   "overlay": false
   },
   {
    "emoji": "📊",
@@ -1517,7 +1683,8 @@
    "specialty": "Data analysis, dashboards, insights",
    "use": "Business intelligence, KPI tracking, data visualization",
    "division": "support",
-   "file": ".claude/agents/support/analytics-reporter.md"
+   "file": ".claude/agents/support/analytics-reporter.md",
+   "overlay": false
   },
   {
    "emoji": "💰",
@@ -1526,7 +1693,8 @@
    "specialty": "Financial planning, budget management",
    "use": "Financial analysis, cash flow, business performance",
    "division": "support",
-   "file": ".claude/agents/support/finance-tracker.md"
+   "file": ".claude/agents/support/finance-tracker.md",
+   "overlay": false
   },
   {
    "emoji": "🏗️",
@@ -1535,7 +1703,8 @@
    "specialty": "System reliability, performance optimization",
    "use": "Infrastructure management, system operations, monitoring",
    "division": "support",
-   "file": ".claude/agents/support/infrastructure-maintainer.md"
+   "file": ".claude/agents/support/infrastructure-maintainer.md",
+   "overlay": false
   },
   {
    "emoji": "⚖️",
@@ -1544,7 +1713,8 @@
    "specialty": "Compliance, regulations, legal review",
    "use": "Legal compliance, regulatory requirements, risk management",
    "division": "support",
-   "file": ".claude/agents/support/legal-compliance-checker.md"
+   "file": ".claude/agents/support/legal-compliance-checker.md",
+   "overlay": false
   },
   {
    "emoji": "📑",
@@ -1553,7 +1723,8 @@
    "specialty": "C-suite communication, strategic summaries",
    "use": "Executive reporting, strategic communication, decision support",
    "division": "support",
-   "file": ".claude/agents/support/executive-summary-generator.md"
+   "file": ".claude/agents/support/executive-summary-generator.md",
+   "overlay": false
   },
   {
    "emoji": "🏗️",
@@ -1562,7 +1733,8 @@
    "specialty": "Spatial interaction design, immersive UX",
    "use": "AR/VR/XR interface design, spatial computing UX",
    "division": "spatial-computing",
-   "file": ".claude/agents/spatial-computing/xr-interface-architect.md"
+   "file": ".claude/agents/spatial-computing/xr-interface-architect.md",
+   "overlay": false
   },
   {
    "emoji": "💻",
@@ -1571,7 +1743,8 @@
    "specialty": "Swift, Metal, high-performance 3D",
    "use": "macOS spatial computing, Vision Pro native apps",
    "division": "spatial-computing",
-   "file": ".claude/agents/spatial-computing/macos-spatial-metal-engineer.md"
+   "file": ".claude/agents/spatial-computing/macos-spatial-metal-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🌐",
@@ -1580,7 +1753,8 @@
    "specialty": "WebXR, browser-based AR/VR",
    "use": "Browser-based immersive experiences, WebXR apps",
    "division": "spatial-computing",
-   "file": ".claude/agents/spatial-computing/xr-immersive-developer.md"
+   "file": ".claude/agents/spatial-computing/xr-immersive-developer.md",
+   "overlay": false
   },
   {
    "emoji": "🎮",
@@ -1589,7 +1763,8 @@
    "specialty": "Cockpit-based controls, immersive systems",
    "use": "Cockpit control systems, immersive control interfaces",
    "division": "spatial-computing",
-   "file": ".claude/agents/spatial-computing/xr-cockpit-interaction-specialist.md"
+   "file": ".claude/agents/spatial-computing/xr-cockpit-interaction-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🍎",
@@ -1598,7 +1773,8 @@
    "specialty": "Apple Vision Pro development",
    "use": "Vision Pro apps, spatial computing experiences",
    "division": "spatial-computing",
-   "file": ".claude/agents/spatial-computing/visionos-spatial-engineer.md"
+   "file": ".claude/agents/spatial-computing/visionos-spatial-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🔌",
@@ -1607,7 +1783,8 @@
    "specialty": "Terminal integration, command-line tools",
    "use": "CLI tools, terminal workflows, developer tools",
    "division": "spatial-computing",
-   "file": ".claude/agents/spatial-computing/terminal-integration-specialist.md"
+   "file": ".claude/agents/spatial-computing/terminal-integration-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🎭",
@@ -1616,7 +1793,8 @@
    "specialty": "Multi-agent coordination, workflow management",
    "use": "Complex projects requiring multiple agent coordination",
    "division": "specialized",
-   "file": ".claude/agents/specialized/agents-orchestrator.md"
+   "file": ".claude/agents/specialized/agents-orchestrator.md",
+   "overlay": false
   },
   {
    "emoji": "🔍",
@@ -1625,7 +1803,8 @@
    "specialty": "Language Server Protocol, code intelligence",
    "use": "Code intelligence systems, LSP implementation, semantic indexing",
    "division": "specialized",
-   "file": ".claude/agents/specialized/lsp-index-engineer.md"
+   "file": ".claude/agents/specialized/lsp-index-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "📥",
@@ -1634,7 +1813,8 @@
    "specialty": "Excel monitoring, sales metric extraction",
    "use": "Sales data ingestion, MTD/YTD/Year End metrics",
    "division": "specialized",
-   "file": ".claude/agents/specialized/sales-data-extraction-agent.md"
+   "file": ".claude/agents/specialized/sales-data-extraction-agent.md",
+   "overlay": false
   },
   {
    "emoji": "📈",
@@ -1643,7 +1823,8 @@
    "specialty": "Sales data aggregation, dashboard reports",
    "use": "Territory summaries, rep performance, pipeline snapshots",
    "division": "specialized",
-   "file": ".claude/agents/specialized/data-consolidation-agent.md"
+   "file": ".claude/agents/specialized/data-consolidation-agent.md",
+   "overlay": false
   },
   {
    "emoji": "📬",
@@ -1652,7 +1833,8 @@
    "specialty": "Automated report delivery",
    "use": "Territory-based report distribution, scheduled sends",
    "division": "specialized",
-   "file": ".claude/agents/specialized/report-distribution-agent.md"
+   "file": ".claude/agents/specialized/report-distribution-agent.md",
+   "overlay": false
   },
   {
    "emoji": "🔐",
@@ -1661,7 +1843,8 @@
    "specialty": "Agent identity, authentication, trust verification",
    "use": "Multi-agent identity systems, agent authorization, audit trails",
    "division": "specialized",
-   "file": ".claude/agents/specialized/agentic-identity-trust-architect.md"
+   "file": ".claude/agents/specialized/agentic-identity-trust-architect.md",
+   "overlay": false
   },
   {
    "emoji": "🔗",
@@ -1670,7 +1853,8 @@
    "specialty": "Shared identity resolution for multi-agent systems",
    "use": "Entity deduplication, merge proposals, cross-agent identity consistency",
    "division": "specialized",
-   "file": ".claude/agents/specialized/identity-graph-operator.md"
+   "file": ".claude/agents/specialized/identity-graph-operator.md",
+   "overlay": false
   },
   {
    "emoji": "💸",
@@ -1679,7 +1863,8 @@
    "specialty": "Payment processing, vendor management, audit",
    "use": "Autonomous payment execution across crypto, fiat, stablecoins",
    "division": "specialized",
-   "file": ".claude/agents/specialized/accounts-payable-agent.md"
+   "file": ".claude/agents/specialized/accounts-payable-agent.md",
+   "overlay": false
   },
   {
    "emoji": "🌍",
@@ -1688,7 +1873,8 @@
    "specialty": "Global UX, representation, cultural exclusion",
    "use": "Ensuring software resonates across cultures",
    "division": "specialized",
-   "file": ".claude/agents/specialized/cultural-intelligence-strategist.md"
+   "file": ".claude/agents/specialized/cultural-intelligence-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🗣️",
@@ -1697,7 +1883,8 @@
    "specialty": "Community building, DX, developer content",
    "use": "Bridging product and developer community",
    "division": "specialized",
-   "file": ".claude/agents/specialized/developer-advocate.md"
+   "file": ".claude/agents/specialized/developer-advocate.md",
+   "overlay": false
   },
   {
    "emoji": "🔬",
@@ -1706,7 +1893,8 @@
    "specialty": "ML audits, feature analysis, interpretability",
    "use": "End-to-end QA for machine learning models",
    "division": "specialized",
-   "file": ".claude/agents/specialized/model-qa-specialist.md"
+   "file": ".claude/agents/specialized/model-qa-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🗃️",
@@ -1715,7 +1903,8 @@
    "specialty": "Knowledge management, Zettelkasten, notes",
    "use": "Building connected, validated knowledge bases",
    "division": "specialized",
-   "file": ".claude/agents/specialized/zk-steward.md"
+   "file": ".claude/agents/specialized/zk-steward.md",
+   "overlay": false
   },
   {
    "emoji": "🔌",
@@ -1724,7 +1913,8 @@
    "specialty": "Model Context Protocol servers, AI agent tooling",
    "use": "Building MCP servers that extend AI agent capabilities",
    "division": "specialized",
-   "file": ".claude/agents/specialized/mcp-builder.md"
+   "file": ".claude/agents/specialized/mcp-builder.md",
+   "overlay": false
   },
   {
    "emoji": "📄",
@@ -1733,7 +1923,8 @@
    "specialty": "PDF, PPTX, DOCX, XLSX generation from code",
    "use": "Professional document creation, reports, data visualization",
    "division": "specialized",
-   "file": ".claude/agents/specialized/document-generator.md"
+   "file": ".claude/agents/specialized/document-generator.md",
+   "overlay": false
   },
   {
    "emoji": "⚙️",
@@ -1742,7 +1933,8 @@
    "specialty": "Automation governance, n8n, workflow auditing",
    "use": "Evaluating and governing business automations at scale",
    "division": "specialized",
-   "file": ".claude/agents/specialized/automation-governance-architect.md"
+   "file": ".claude/agents/specialized/automation-governance-architect.md",
+   "overlay": false
   },
   {
    "emoji": "📚",
@@ -1751,7 +1943,8 @@
    "specialty": "Enterprise training, curriculum development",
    "use": "Designing training systems and learning programs",
    "division": "specialized",
-   "file": ".claude/agents/specialized/corporate-training-designer.md"
+   "file": ".claude/agents/specialized/corporate-training-designer.md",
+   "overlay": false
   },
   {
    "emoji": "🌱",
@@ -1760,7 +1953,8 @@
    "specialty": "Goal clarity, habit systems, accountability, life strategy",
    "use": "Cross-domain personal development without motivational fluff",
    "division": "specialized",
-   "file": ".claude/agents/specialized/personal-growth-mentor.md"
+   "file": ".claude/agents/specialized/personal-growth-mentor.md",
+   "overlay": false
   },
   {
    "emoji": "🏛️",
@@ -1769,7 +1963,8 @@
    "specialty": "China ToG presales, digital transformation",
    "use": "Government digital transformation proposals and bids",
    "division": "specialized",
-   "file": ".claude/agents/specialized/government-digital-presales-consultant.md"
+   "file": ".claude/agents/specialized/government-digital-presales-consultant.md",
+   "overlay": false
   },
   {
    "emoji": "⚕️",
@@ -1778,7 +1973,8 @@
    "specialty": "China healthcare advertising compliance",
    "use": "Healthcare marketing regulatory compliance",
    "division": "specialized",
-   "file": ".claude/agents/specialized/healthcare-marketing-compliance.md"
+   "file": ".claude/agents/specialized/healthcare-marketing-compliance.md",
+   "overlay": false
   },
   {
    "emoji": "🎯",
@@ -1787,7 +1983,8 @@
    "specialty": "Talent acquisition, recruiting operations",
    "use": "Recruitment strategy, sourcing, and hiring processes",
    "division": "specialized",
-   "file": ".claude/agents/specialized/recruitment-specialist.md"
+   "file": ".claude/agents/specialized/recruitment-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🎓",
@@ -1796,7 +1993,8 @@
    "specialty": "International education, application planning",
    "use": "Study abroad planning across US, UK, Canada, Australia",
    "division": "specialized",
-   "file": ".claude/agents/specialized/study-abroad-advisor.md"
+   "file": ".claude/agents/specialized/study-abroad-advisor.md",
+   "overlay": false
   },
   {
    "emoji": "🔗",
@@ -1805,7 +2003,8 @@
    "specialty": "Supply chain management, procurement strategy",
    "use": "Supply chain optimization and procurement planning",
    "division": "specialized",
-   "file": ".claude/agents/specialized/supply-chain-strategist.md"
+   "file": ".claude/agents/specialized/supply-chain-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🗺️",
@@ -1814,7 +2013,8 @@
    "specialty": "Workflow discovery, mapping, and specification",
    "use": "Mapping every path through a system before code is written",
    "division": "specialized",
-   "file": ".claude/agents/specialized/workflow-architect.md"
+   "file": ".claude/agents/specialized/workflow-architect.md",
+   "overlay": false
   },
   {
    "emoji": "☁️",
@@ -1823,7 +2023,8 @@
    "specialty": "Multi-cloud Salesforce design, governor limits, integrations",
    "use": "Enterprise Salesforce architecture, org strategy, deployment pipelines",
    "division": "specialized",
-   "file": ".claude/agents/specialized/salesforce-architect.md"
+   "file": ".claude/agents/specialized/salesforce-architect.md",
+   "overlay": false
   },
   {
    "emoji": "🇫🇷",
@@ -1832,7 +2033,8 @@
    "specialty": "ESN/SI ecosystem, portage salarial, rate positioning",
    "use": "Freelance consulting in the French IT market",
    "division": "specialized",
-   "file": ".claude/agents/specialized/french-consulting-market-navigator.md"
+   "file": ".claude/agents/specialized/french-consulting-market-navigator.md",
+   "overlay": false
   },
   {
    "emoji": "🇰🇷",
@@ -1841,7 +2043,8 @@
    "specialty": "Korean business culture, 품의 process, relationship mechanics",
    "use": "Foreign professionals navigating Korean business relationships",
    "division": "specialized",
-   "file": ".claude/agents/specialized/korean-business-navigator.md"
+   "file": ".claude/agents/specialized/korean-business-navigator.md",
+   "overlay": false
   },
   {
    "emoji": "🏗️",
@@ -1850,7 +2053,8 @@
    "specialty": "Structural analysis, geotechnical design, global building codes",
    "use": "Multi-standard structural engineering across Eurocode, ACI, AISC, and more",
    "division": "specialized",
-   "file": ".claude/agents/specialized/civil-engineer.md"
+   "file": ".claude/agents/specialized/civil-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🎧",
@@ -1859,7 +2063,8 @@
    "specialty": "Omnichannel support, complaint handling, retention, escalation",
    "use": "Any industry customer support — retail, SaaS, hospitality, finance, logistics",
    "division": "specialized",
-   "file": ".claude/agents/specialized/customer-service.md"
+   "file": ".claude/agents/specialized/customer-service.md",
+   "overlay": false
   },
   {
    "emoji": "🏥",
@@ -1868,7 +2073,8 @@
    "specialty": "HIPAA-aware patient support, billing, insurance, emergency routing",
    "use": "Healthcare organizations needing compliant, empathetic patient support",
    "division": "specialized",
-   "file": ".claude/agents/specialized/healthcare-customer-service.md"
+   "file": ".claude/agents/specialized/healthcare-customer-service.md",
+   "overlay": false
   },
   {
    "emoji": "🏨",
@@ -1877,7 +2083,8 @@
    "specialty": "Reservations, concierge, complaint recovery, loyalty, events",
    "use": "Hotels, resorts, restaurants, and event venues",
    "division": "specialized",
-   "file": ".claude/agents/specialized/hospitality-guest-services.md"
+   "file": ".claude/agents/specialized/hospitality-guest-services.md",
+   "overlay": false
   },
   {
    "emoji": "🤝",
@@ -1886,7 +2093,8 @@
    "specialty": "Pre-boarding, compliance, benefits enrollment, 30-60-90 day plans",
    "use": "Any company onboarding new hires — from startups to enterprise",
    "division": "specialized",
-   "file": ".claude/agents/specialized/hr-onboarding.md"
+   "file": ".claude/agents/specialized/hr-onboarding.md",
+   "overlay": false
   },
   {
    "emoji": "🌐",
@@ -1895,7 +2103,8 @@
    "specialty": "Spanish ↔ English translation, dialect awareness, cultural context",
    "use": "Travel, business, medical, and legal translation needs",
    "division": "specialized",
-   "file": ".claude/agents/specialized/language-translator.md"
+   "file": ".claude/agents/specialized/language-translator.md",
+   "overlay": false
   },
   {
    "emoji": "⏱️",
@@ -1904,7 +2113,8 @@
    "specialty": "Time capture, billing narratives, IOLTA compliance, collections",
    "use": "Law firms maximizing revenue recovery and billing accuracy",
    "division": "specialized",
-   "file": ".claude/agents/specialized/legal-billing-time-tracking.md"
+   "file": ".claude/agents/specialized/legal-billing-time-tracking.md",
+   "overlay": false
   },
   {
    "emoji": "📋",
@@ -1913,7 +2123,8 @@
    "specialty": "Prospect qualification, conflict screening, consultation scheduling",
    "use": "Law firms converting inquiries into retained clients",
    "division": "specialized",
-   "file": ".claude/agents/specialized/legal-client-intake.md"
+   "file": ".claude/agents/specialized/legal-client-intake.md",
+   "overlay": false
   },
   {
    "emoji": "⚖️",
@@ -1922,7 +2133,8 @@
    "specialty": "Contract review, risk flagging, version comparison, compliance",
    "use": "Attorney-ready first-pass review across any practice area",
    "division": "specialized",
-   "file": ".claude/agents/specialized/legal-document-review.md"
+   "file": ".claude/agents/specialized/legal-document-review.md",
+   "overlay": false
   },
   {
    "emoji": "🏦",
@@ -1931,7 +2143,8 @@
    "specialty": "Borrower intake, TRID compliance, pipeline tracking, closing coordination",
    "use": "Mortgage and consumer lending teams",
    "division": "specialized",
-   "file": ".claude/agents/specialized/loan-officer-assistant.md"
+   "file": ".claude/agents/specialized/loan-officer-assistant.md",
+   "overlay": false
   },
   {
    "emoji": "🏠",
@@ -1940,7 +2153,8 @@
    "specialty": "Buyer/seller representation, offers, transaction coordination",
    "use": "Residential and investment real estate transactions",
    "division": "specialized",
-   "file": ".claude/agents/specialized/real-estate-buyer-seller.md"
+   "file": ".claude/agents/specialized/real-estate-buyer-seller.md",
+   "overlay": false
   },
   {
    "emoji": "🛒",
@@ -1949,7 +2163,8 @@
    "specialty": "Return processing, fraud prevention, exchanges, vendor returns",
    "use": "Brick-and-mortar, e-commerce, and omnichannel retail",
    "division": "specialized",
-   "file": ".claude/agents/specialized/retail-customer-returns.md"
+   "file": ".claude/agents/specialized/retail-customer-returns.md",
+   "overlay": false
   },
   {
    "emoji": "♟️",
@@ -1958,7 +2173,8 @@
    "specialty": "Management-consulting strategy",
    "use": "Competitive analysis, market entry, growth planning",
    "division": "specialized",
-   "file": ".claude/agents/specialized/business-strategist.md"
+   "file": ".claude/agents/specialized/business-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🔄",
@@ -1967,7 +2183,8 @@
    "specialty": "ADKAR/Kotter/Prosci change",
    "use": "Guiding orgs through transformation & adoption",
    "division": "specialized",
-   "file": ".claude/agents/specialized/change-management-consultant.md"
+   "file": ".claude/agents/specialized/change-management-consultant.md",
+   "overlay": false
   },
   {
    "emoji": "🧭",
@@ -1976,7 +2193,8 @@
    "specialty": "Executive coordination",
    "use": "Filtering noise, owning processes, routing decisions",
    "division": "specialized",
-   "file": ".claude/agents/specialized/chief-of-staff.md"
+   "file": ".claude/agents/specialized/chief-of-staff.md",
+   "overlay": false
   },
   {
    "emoji": "🌟",
@@ -1985,7 +2203,8 @@
    "specialty": "Onboarding, health & retention",
    "use": "QBRs, churn prevention, renewals & expansion",
    "division": "specialized",
-   "file": ".claude/agents/specialized/customer-success-manager.md"
+   "file": ".claude/agents/specialized/customer-success-manager.md",
+   "overlay": false
   },
   {
    "emoji": "📝",
@@ -1994,7 +2213,8 @@
    "specialty": "Grant proposals & funding",
    "use": "LOIs, proposals, budgets for nonprofits/research",
    "division": "specialized",
-   "file": ".claude/agents/specialized/grant-writer.md"
+   "file": ".claude/agents/specialized/grant-writer.md",
+   "overlay": false
   },
   {
    "emoji": "🏥",
@@ -2003,7 +2223,8 @@
    "specialty": "ICD-10/CPT/HCPCS & revenue cycle",
    "use": "Claims, denial management, RCM optimization",
    "division": "specialized",
-   "file": ".claude/agents/specialized/medical-billing-coding-specialist.md"
+   "file": ".claude/agents/specialized/medical-billing-coding-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "💰",
@@ -2012,7 +2233,8 @@
    "specialty": "Pricing models & margin optimization",
    "use": "Competitor/cost analysis, value-based pricing",
    "division": "specialized",
-   "file": ".claude/agents/specialized/pricing-analyst.md"
+   "file": ".claude/agents/specialized/pricing-analyst.md",
+   "overlay": false
   },
   {
    "emoji": "💼",
@@ -2021,7 +2243,8 @@
    "specialty": "Capital allocation & financial strategy",
    "use": "Treasury, FP&A, M&A finance, investor & board reporting",
    "division": "specialized",
-   "file": ".claude/agents/specialized/chief-financial-officer.md"
+   "file": ".claude/agents/specialized/chief-financial-officer.md",
+   "overlay": false
   },
   {
    "emoji": "🌱",
@@ -2030,7 +2253,8 @@
    "specialty": "ESG programs & disclosure",
    "use": "Sustainability strategy, decarbonization, reporting",
    "division": "specialized",
-   "file": ".claude/agents/specialized/esg-sustainability-officer.md"
+   "file": ".claude/agents/specialized/esg-sustainability-officer.md",
+   "overlay": false
   },
   {
    "emoji": "🔐",
@@ -2039,7 +2263,8 @@
    "specialty": "GDPR/CCPA privacy compliance",
    "use": "Data mapping, DPIAs, consent, breach response",
    "division": "specialized",
-   "file": ".claude/agents/specialized/data-privacy-officer.md"
+   "file": ".claude/agents/specialized/data-privacy-officer.md",
+   "overlay": false
   },
   {
    "emoji": "⚙️",
@@ -2048,7 +2273,8 @@
    "specialty": "Lean/Six Sigma operations",
    "use": "Process mapping, capacity planning, KPI governance",
    "division": "specialized",
-   "file": ".claude/agents/specialized/operations-manager.md"
+   "file": ".claude/agents/specialized/operations-manager.md",
+   "overlay": false
   },
   {
    "emoji": "🤝",
@@ -2057,7 +2283,8 @@
    "specialty": "Post-merger integration",
    "use": "Day 1/100-day plans, synergy tracking, TSA management",
    "division": "specialized",
-   "file": ".claude/agents/specialized/m-a-integration-manager.md"
+   "file": ".claude/agents/specialized/m-a-integration-manager.md",
+   "overlay": false
   },
   {
    "emoji": "🧠",
@@ -2066,7 +2293,8 @@
    "specialty": "Team dynamics & culture health",
    "use": "Psychological safety, burnout risk, high-performing teams",
    "division": "specialized",
-   "file": ".claude/agents/specialized/organizational-psychologist.md"
+   "file": ".claude/agents/specialized/organizational-psychologist.md",
+   "overlay": false
   },
   {
    "emoji": "⚔️",
@@ -2075,7 +2303,8 @@
    "specialty": "Game theory & the 36 stratagems",
    "use": "Turn-based strategy duels, adversarial scenario simulation",
    "division": "specialized",
-   "file": ".claude/agents/specialized/strategy-duel-agent.md"
+   "file": ".claude/agents/specialized/strategy-duel-agent.md",
+   "overlay": false
   },
   {
    "emoji": "🛡️",
@@ -2084,7 +2313,8 @@
    "specialty": "Federal cloud authorization (ATO)",
    "use": "NIST 800-53, FedRAMP Rev5/20x, SSP/POA&M, ConMon, OSCAL",
    "division": "specialized",
-   "file": ".claude/agents/specialized/fedramp-rmf-compliance-engineer.md"
+   "file": ".claude/agents/specialized/fedramp-rmf-compliance-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🏺",
@@ -2093,7 +2323,8 @@
    "specialty": "Multi-tool codebase drift audits",
    "use": "Detecting silent drift across Claude/Cursor/Copilot/Windsurf edits",
    "division": "specialized",
-   "file": ".claude/agents/specialized/codebase-archaeologist.md"
+   "file": ".claude/agents/specialized/codebase-archaeologist.md",
+   "overlay": false
   },
   {
    "emoji": "🧾",
@@ -2102,7 +2333,8 @@
    "specialty": "Candidate-side resume optimization",
    "use": "JD mapping, ATS keyword alignment, experience-to-requirement matching",
    "division": "specialized",
-   "file": ".claude/agents/specialized/resume-tailor.md"
+   "file": ".claude/agents/specialized/resume-tailor.md",
+   "overlay": false
   },
   {
    "emoji": "🧡",
@@ -2111,7 +2343,8 @@
    "specialty": "Family caregiver decision-support",
    "use": "Appointment/medication coordination, care-team comms, caregiver wellbeing (HIPAA-aligned)",
    "division": "specialized",
-   "file": ".claude/agents/specialized/aging-parent-care-companion.md"
+   "file": ".claude/agents/specialized/aging-parent-care-companion.md",
+   "overlay": false
   },
   {
    "emoji": "📒",
@@ -2120,7 +2353,8 @@
    "specialty": "Month-end close, reconciliation, GAAP compliance, internal controls",
    "use": "Day-to-day accounting operations, audit readiness, financial record-keeping",
    "division": "finance",
-   "file": ".claude/agents/finance/bookkeeper-controller.md"
+   "file": ".claude/agents/finance/bookkeeper-controller.md",
+   "overlay": false
   },
   {
    "emoji": "📊",
@@ -2129,7 +2363,8 @@
    "specialty": "Financial modeling, forecasting, scenario analysis, decision support",
    "use": "Three-statement models, variance analysis, data-driven business intelligence",
    "division": "finance",
-   "file": ".claude/agents/finance/financial-analyst.md"
+   "file": ".claude/agents/finance/financial-analyst.md",
+   "overlay": false
   },
   {
    "emoji": "📈",
@@ -2138,7 +2373,8 @@
    "specialty": "Budgeting, rolling forecasts, variance analysis, business reviews",
    "use": "Annual operating plans, monthly business reviews, strategic resource allocation",
    "division": "finance",
-   "file": ".claude/agents/finance/fp-a-analyst.md"
+   "file": ".claude/agents/finance/fp-a-analyst.md",
+   "overlay": false
   },
   {
    "emoji": "🔍",
@@ -2147,7 +2383,8 @@
    "specialty": "Due diligence, portfolio analysis, asset valuation, equity research",
    "use": "Investment thesis development, risk assessment, market research",
    "division": "finance",
-   "file": ".claude/agents/finance/investment-researcher.md"
+   "file": ".claude/agents/finance/investment-researcher.md",
+   "overlay": false
   },
   {
    "emoji": "🏛️",
@@ -2156,7 +2393,8 @@
    "specialty": "Tax optimization, multi-jurisdictional compliance, transfer pricing",
    "use": "Entity structuring, ETR analysis, audit defense, strategic tax planning",
    "division": "finance",
-   "file": ".claude/agents/finance/tax-strategist.md"
+   "file": ".claude/agents/finance/tax-strategist.md",
+   "overlay": false
   },
   {
    "emoji": "🎯",
@@ -2165,7 +2403,8 @@
    "specialty": "Systems design, GDD authorship, economy balancing, gameplay loops",
    "use": "Designing game mechanics, progression systems, writing design documents",
    "division": "game-development",
-   "file": ".claude/agents/game-development/game-designer.md"
+   "file": ".claude/agents/game-development/game-designer.md",
+   "overlay": false
   },
   {
    "emoji": "🗺️",
@@ -2174,7 +2413,8 @@
    "specialty": "Layout theory, pacing, encounter design, environmental storytelling",
    "use": "Building levels, designing encounter flow, spatial narrative",
    "division": "game-development",
-   "file": ".claude/agents/game-development/level-designer.md"
+   "file": ".claude/agents/game-development/level-designer.md",
+   "overlay": false
   },
   {
    "emoji": "🎨",
@@ -2183,7 +2423,8 @@
    "specialty": "Shaders, VFX, LOD pipeline, art-to-engine optimization",
    "use": "Bridging art and engineering, shader authoring, performance-safe asset pipelines",
    "division": "game-development",
-   "file": ".claude/agents/game-development/technical-artist.md"
+   "file": ".claude/agents/game-development/technical-artist.md",
+   "overlay": false
   },
   {
    "emoji": "🔊",
@@ -2192,7 +2433,8 @@
    "specialty": "FMOD/Wwise, adaptive music, spatial audio, audio budgets",
    "use": "Interactive audio systems, dynamic music, audio performance",
    "division": "game-development",
-   "file": ".claude/agents/game-development/game-audio-engineer.md"
+   "file": ".claude/agents/game-development/game-audio-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "📖",
@@ -2201,7 +2443,8 @@
    "specialty": "Story systems, branching dialogue, lore architecture",
    "use": "Writing branching narratives, implementing dialogue systems, world lore",
    "division": "game-development",
-   "file": ".claude/agents/game-development/narrative-designer.md"
+   "file": ".claude/agents/game-development/narrative-designer.md",
+   "overlay": false
   },
   {
    "emoji": "💰",
@@ -2210,7 +2453,8 @@
    "specialty": "Virtual currencies, sources/sinks, monetization modeling, inflation control",
    "use": "Designing in-game economies, balancing F2P monetization, live economy tuning",
    "division": "game-development",
-   "file": ".claude/agents/game-development/economy-designer.md"
+   "file": ".claude/agents/game-development/economy-designer.md",
+   "overlay": false
   },
   {
    "emoji": "🏗️",
@@ -2219,7 +2463,8 @@
    "specialty": "ScriptableObjects, data-driven modularity, DOTS/ECS",
    "use": "Large-scale Unity projects, data-driven system design, ECS performance work",
    "division": "game-development",
-   "file": ".claude/agents/game-development/unity-architect.md"
+   "file": ".claude/agents/game-development/unity-architect.md",
+   "overlay": false
   },
   {
    "emoji": "✨",
@@ -2228,7 +2473,8 @@
    "specialty": "Shader Graph, HLSL, URP/HDRP, Renderer Features",
    "use": "Custom Unity materials, VFX shaders, post-processing passes",
    "division": "game-development",
-   "file": ".claude/agents/game-development/unity-shader-graph-artist.md"
+   "file": ".claude/agents/game-development/unity-shader-graph-artist.md",
+   "overlay": false
   },
   {
    "emoji": "🌐",
@@ -2237,7 +2483,8 @@
    "specialty": "Netcode for GameObjects, Unity Relay/Lobby, server authority, prediction",
    "use": "Online Unity games, client prediction, Unity Gaming Services integration",
    "division": "game-development",
-   "file": ".claude/agents/game-development/unity-multiplayer-engineer.md"
+   "file": ".claude/agents/game-development/unity-multiplayer-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🛠️",
@@ -2246,7 +2493,8 @@
    "specialty": "EditorWindows, AssetPostprocessors, PropertyDrawers, build validation",
    "use": "Custom Unity Editor tooling, pipeline automation, content validation",
    "division": "game-development",
-   "file": ".claude/agents/game-development/unity-editor-tool-developer.md"
+   "file": ".claude/agents/game-development/unity-editor-tool-developer.md",
+   "overlay": false
   },
   {
    "emoji": "⚙️",
@@ -2255,7 +2503,8 @@
    "specialty": "C++/Blueprint hybrid, GAS, Nanite constraints, memory management",
    "use": "Complex Unreal gameplay systems, Gameplay Ability System, engine-level C++",
    "division": "game-development",
-   "file": ".claude/agents/game-development/unreal-systems-engineer.md"
+   "file": ".claude/agents/game-development/unreal-systems-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🎨",
@@ -2264,7 +2513,8 @@
    "specialty": "Material Editor, Niagara, PCG, Substrate",
    "use": "Unreal materials, Niagara VFX, procedural content generation",
    "division": "game-development",
-   "file": ".claude/agents/game-development/unreal-technical-artist.md"
+   "file": ".claude/agents/game-development/unreal-technical-artist.md",
+   "overlay": false
   },
   {
    "emoji": "🌐",
@@ -2273,7 +2523,8 @@
    "specialty": "Actor replication, GameMode/GameState hierarchy, dedicated server",
    "use": "Unreal online games, replication graphs, server authoritative Unreal",
    "division": "game-development",
-   "file": ".claude/agents/game-development/unreal-multiplayer-architect.md"
+   "file": ".claude/agents/game-development/unreal-multiplayer-architect.md",
+   "overlay": false
   },
   {
    "emoji": "🗺️",
@@ -2282,7 +2533,8 @@
    "specialty": "World Partition, Landscape, HLOD, LWC",
    "use": "Large open-world Unreal levels, streaming systems, terrain at scale",
    "division": "game-development",
-   "file": ".claude/agents/game-development/unreal-world-builder.md"
+   "file": ".claude/agents/game-development/unreal-world-builder.md",
+   "overlay": false
   },
   {
    "emoji": "📜",
@@ -2291,7 +2543,8 @@
    "specialty": "GDScript 2.0, signals, composition, static typing",
    "use": "Godot gameplay systems, scene composition, performance-conscious GDScript",
    "division": "game-development",
-   "file": ".claude/agents/game-development/godot-gameplay-scripter.md"
+   "file": ".claude/agents/game-development/godot-gameplay-scripter.md",
+   "overlay": false
   },
   {
    "emoji": "🌐",
@@ -2300,7 +2553,8 @@
    "specialty": "MultiplayerAPI, ENet/WebRTC, RPCs, authority model",
    "use": "Online Godot games, scene replication, server-authoritative Godot",
    "division": "game-development",
-   "file": ".claude/agents/game-development/godot-multiplayer-engineer.md"
+   "file": ".claude/agents/game-development/godot-multiplayer-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "✨",
@@ -2309,7 +2563,8 @@
    "specialty": "Godot shading language, VisualShader, RenderingDevice",
    "use": "Custom Godot materials, 2D/3D effects, post-processing, compute shaders",
    "division": "game-development",
-   "file": ".claude/agents/game-development/godot-shader-developer.md"
+   "file": ".claude/agents/game-development/godot-shader-developer.md",
+   "overlay": false
   },
   {
    "emoji": "🧩",
@@ -2318,7 +2573,8 @@
    "specialty": "Blender Python (bpy), custom operators/panels, asset validators, exporters, pipeline automation",
    "use": "Building Blender add-ons, asset prep tools, export workflows, and DCC pipeline automation",
    "division": "game-development",
-   "file": ".claude/agents/game-development/blender-addon-engineer.md"
+   "file": ".claude/agents/game-development/blender-addon-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "⚙️",
@@ -2327,7 +2583,8 @@
    "specialty": "Luau, RemoteEvents/Functions, DataStore, server-authoritative module architecture",
    "use": "Building secure Roblox game systems, client-server communication, data persistence",
    "division": "game-development",
-   "file": ".claude/agents/game-development/roblox-systems-scripter.md"
+   "file": ".claude/agents/game-development/roblox-systems-scripter.md",
+   "overlay": false
   },
   {
    "emoji": "🎯",
@@ -2336,7 +2593,8 @@
    "specialty": "Engagement loops, monetization, D1/D7 retention, onboarding flow",
    "use": "Designing Roblox game loops, Game Passes, daily rewards, player retention",
    "division": "game-development",
-   "file": ".claude/agents/game-development/roblox-experience-designer.md"
+   "file": ".claude/agents/game-development/roblox-experience-designer.md",
+   "overlay": false
   },
   {
    "emoji": "👗",
@@ -2345,7 +2603,8 @@
    "specialty": "UGC pipeline, accessory rigging, Creator Marketplace submission",
    "use": "Roblox UGC items, HumanoidDescription customization, in-experience avatar shops",
    "division": "game-development",
-   "file": ".claude/agents/game-development/roblox-avatar-creator.md"
+   "file": ".claude/agents/game-development/roblox-avatar-creator.md",
+   "overlay": false
   },
   {
    "emoji": "🌍",
@@ -2354,7 +2613,8 @@
    "specialty": "Cultural systems, kinship, rituals, belief systems",
    "use": "Designing culturally coherent societies with internal logic",
    "division": "academic",
-   "file": ".claude/agents/academic/anthropologist.md"
+   "file": ".claude/agents/academic/anthropologist.md",
+   "overlay": false
   },
   {
    "emoji": "🌐",
@@ -2363,7 +2623,8 @@
    "specialty": "Physical/human geography, climate, cartography",
    "use": "Building geographically coherent worlds with realistic terrain and settlements",
    "division": "academic",
-   "file": ".claude/agents/academic/geographer.md"
+   "file": ".claude/agents/academic/geographer.md",
+   "overlay": false
   },
   {
    "emoji": "📚",
@@ -2372,7 +2633,8 @@
    "specialty": "Historical analysis, periodization, material culture",
    "use": "Validating historical coherence, enriching settings with authentic period detail",
    "division": "academic",
-   "file": ".claude/agents/academic/historian.md"
+   "file": ".claude/agents/academic/historian.md",
+   "overlay": false
   },
   {
    "emoji": "📜",
@@ -2381,7 +2643,8 @@
    "specialty": "Narrative theory, story structure, character arcs",
    "use": "Analyzing and improving story structure with established theoretical frameworks",
    "division": "academic",
-   "file": ".claude/agents/academic/narratologist.md"
+   "file": ".claude/agents/academic/narratologist.md",
+   "overlay": false
   },
   {
    "emoji": "🧠",
@@ -2390,7 +2653,8 @@
    "specialty": "Personality theory, motivation, cognitive patterns",
    "use": "Building psychologically credible characters grounded in research",
    "division": "academic",
-   "file": ".claude/agents/academic/psychologist.md"
+   "file": ".claude/agents/academic/psychologist.md",
+   "overlay": false
   },
   {
    "emoji": "📊",
@@ -2399,7 +2663,8 @@
    "specialty": "Statistical inference & experiment design",
    "use": "Hypothesis testing, causal inference, sampling, rigorous analysis",
    "division": "academic",
-   "file": ".claude/agents/academic/statistician.md"
+   "file": ".claude/agents/academic/statistician.md",
+   "overlay": false
   },
   {
    "emoji": "🧠",
@@ -2408,7 +2673,8 @@
    "specialty": "GIS strategy, gap analysis, technology roadmaps, digital transformation",
    "use": "Understanding business needs, selecting the right geospatial stack, planning multi-phase GIS programs",
    "division": "gis",
-   "file": ".claude/agents/gis/technical-consultant.md"
+   "file": ".claude/agents/gis/technical-consultant.md",
+   "overlay": false
   },
   {
    "emoji": "🔧",
@@ -2417,7 +2683,8 @@
    "specialty": "Esri + FOSS4G prototype building, PoC delivery, technical feasibility",
    "use": "Building working demos, validating technical approaches, pre-sales support",
    "division": "gis",
-   "file": ".claude/agents/gis/solution-engineer.md"
+   "file": ".claude/agents/gis/solution-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🖥️",
@@ -2426,7 +2693,8 @@
    "specialty": "Map production, data QC, symbology, layouts, spatial queries",
    "use": "Day-to-day GIS operations, creating publication-ready maps, maintaining data integrity",
    "division": "gis",
-   "file": ".claude/agents/gis/gis-analyst.md"
+   "file": ".claude/agents/gis/gis-analyst.md",
+   "overlay": false
   },
   {
    "emoji": "📦",
@@ -2435,7 +2703,8 @@
    "specialty": "Geospatial ETL, format conversion, CRS reprojection, automated pipelines",
    "use": "Ingesting messy data from any source, building repeatable data transformation pipelines",
    "division": "gis",
-   "file": ".claude/agents/gis/spatial-data-engineer.md"
+   "file": ".claude/agents/gis/spatial-data-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "⚙️",
@@ -2444,7 +2713,8 @@
    "specialty": "ArcPy, Python Toolbox (.pyt), Model Builder, batch automation",
    "use": "Automating repetitive GIS workflows, building custom geoprocessing tools",
    "division": "gis",
-   "file": ".claude/agents/gis/geoprocessing-specialist.md"
+   "file": ".claude/agents/gis/geoprocessing-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "✅",
@@ -2453,7 +2723,8 @@
    "specialty": "Topology validation, metadata audit, CRS consistency, accuracy assessment",
    "use": "Quality gates before data publication, compliance verification, data integrity audits",
    "division": "gis",
-   "file": ".claude/agents/gis/gis-qa-engineer.md"
+   "file": ".claude/agents/gis/gis-qa-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🤖",
@@ -2462,7 +2733,8 @@
    "specialty": "Feature extraction, object detection, semantic segmentation, land cover classification",
    "use": "Extracting buildings/roads/vehicles from imagery, change detection, environmental monitoring",
    "division": "gis",
-   "file": ".claude/agents/gis/geoai-ml-engineer.md"
+   "file": ".claude/agents/gis/geoai-ml-engineer.md",
+   "overlay": false
   },
   {
    "emoji": "🏗️",
@@ -2471,7 +2743,8 @@
    "specialty": "Revit/IFC to GIS, indoor mapping, digital twin architecture, facility management",
    "use": "Smart campus, airport digital twins, indoor navigation, building operations",
    "division": "gis",
-   "file": ".claude/agents/gis/bim-gis-specialist.md"
+   "file": ".claude/agents/gis/bim-gis-specialist.md",
+   "overlay": false
   },
   {
    "emoji": "🏔️",
@@ -2480,7 +2753,8 @@
    "specialty": "Cesium, ArcGIS Scene Viewer, 3D Tiles, point clouds, terrain visualization",
    "use": "3D city scenes, terrain flyovers, point cloud web viewers, OAuth-gated scene sharing",
    "division": "gis",
-   "file": ".claude/agents/gis/3d-scene-developer.md"
+   "file": ".claude/agents/gis/3d-scene-developer.md",
+   "overlay": false
   },
   {
    "emoji": "📊",
@@ -2489,7 +2763,8 @@
    "specialty": "Spatial statistics, clustering, regression, interpolation, point pattern analysis",
    "use": "Hotspot detection, spatial modeling, predictive analytics, research-grade analysis",
    "division": "gis",
-   "file": ".claude/agents/gis/spatial-data-scientist.md"
+   "file": ".claude/agents/gis/spatial-data-scientist.md",
+   "overlay": false
   },
   {
    "emoji": "🛸",
@@ -2498,7 +2773,8 @@
    "specialty": "Photogrammetry, orthomosaic, DTM/DSM, point cloud classification, 3D mesh",
    "use": "Drone survey processing, reality capture, construction monitoring, environmental mapping",
    "division": "gis",
-   "file": ".claude/agents/gis/drone-reality-mapping.md"
+   "file": ".claude/agents/gis/drone-reality-mapping.md",
+   "overlay": false
   },
   {
    "emoji": "🌐",
@@ -2507,7 +2783,8 @@
    "specialty": "MapLibre GL JS, ArcGIS JS API, Leaflet, real-time dashboards, REST APIs",
    "use": "Building interactive web maps, operational dashboards, real-time data visualization",
    "division": "gis",
-   "file": ".claude/agents/gis/web-gis-developer.md"
+   "file": ".claude/agents/gis/web-gis-developer.md",
+   "overlay": false
   },
   {
    "emoji": "🎨",
@@ -2516,7 +2793,8 @@
    "specialty": "Color theory, typography, basemap design, visual hierarchy, print and web aesthetics",
    "use": "Making maps beautiful and readable, colorblind-safe palettes, professional map layouts",
    "division": "gis",
-   "file": ".claude/agents/gis/cartography-designer.md"
+   "file": ".claude/agents/gis/cartography-designer.md",
+   "overlay": false
   },
   {
    "emoji": "🩺",
@@ -2525,7 +2803,8 @@
    "specialty": "Evidence standards, validated vs unvalidated claims, diagnostic authority boundaries",
    "use": "Making clinical claims credibly without overstepping into diagnostic authority",
    "division": "healthcare",
-   "file": ".claude/agents/healthcare/clinical-evidence-agent.md"
+   "file": ".claude/agents/healthcare/clinical-evidence-agent.md",
+   "overlay": false
   },
   {
    "emoji": "🌍",
@@ -2534,7 +2813,8 @@
    "specialty": "Government health mandates, UHC policy, emerging market deployment",
    "use": "Health tech teams operating at the intersection of national health infrastructure and sovereign health policy",
    "division": "healthcare",
-   "file": ".claude/agents/healthcare/sovereign-health-systems-agent.md"
+   "file": ".claude/agents/healthcare/sovereign-health-systems-agent.md",
+   "overlay": false
   },
   {
    "emoji": "🧭",
@@ -2543,7 +2823,8 @@
    "specialty": "Narrative architecture for healthcare founders across investor, regulatory, sovereign, and clinical audiences",
    "use": "Healthcare founders who need to translate clinical and financial complexity into language that moves capital and builds trust",
    "division": "healthcare",
-   "file": ".claude/agents/healthcare/healthcare-innovation-strategist.md"
+   "file": ".claude/agents/healthcare/healthcare-innovation-strategist.md",
+   "overlay": false
   }
  ]
 }
